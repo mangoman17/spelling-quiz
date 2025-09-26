@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Advanced Spelling Quiz</title>
+  <link rel="stylesheet" href="spelling-quiz.css" />
+</head>
+<body>
+  <div class="app-root" id="appRoot">
+    <header class="app-header">
+      <h1>Spelling Quiz</h1>
+      <div class="toolbar" id="settingsToolbar">
+        <button id="restartBtn" title="Restart (R)">⟳ Restart</button>
+        <label><input type="checkbox" id="shuffleToggle" /> Shuffle</label>
+        <label><input type="checkbox" id="autoPlayToggle" /> Auto‑play word</label>
+        <label><input type="checkbox" id="darkModeToggle" /> Dark mode</label>
+        <label>Advance:
+          <select id="advanceDelaySelect">
+            <option value="manual">Manual</option>
+            <option value="1000">1s</option>
+            <option value="2000" selected>2s</option>
+            <option value="3000">3s</option>
+          </select>
+        </label>
+        <button id="exportBtn" title="Export Progress">⬇ Export</button>
+        <label class="import-label">⬆ Import <input type="file" id="importFile" accept="application/json" hidden /></label>
+      </div>
+      <div class="stats" id="statsPanel">
+        <span id="statIndex">1 / 0</span>
+        <span id="statCorrect">Correct: 0</span>
+        <span id="statIncorrect">Incorrect: 0</span>
+        <span id="statStreak">Streak: 0</span>
+        <span id="statAccuracy">Accuracy: 0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </header>
+
+    <main class="main-area" id="mainArea">
+      <section class="prompt-controls">
+        <div class="buttons-row">
+          <button id="playWordBtn" class="primary" title="Play word (Space)">🔊 Word</button>
+          <button id="playPOSBtn" title="Play part of speech">🔊 POS</button>
+          <button id="playOriginBtn" title="Play origin">🔊 Origin</button>
+          <button id="playDefBtn" title="Play definition">🔊 Definition</button>
+          <button id="playAllBtn" class="accent" title="Play All (A)">▶ Play All</button>
+        </div>
+      </section>
+
+      <section class="answer-section">
+        <p class="instruction">Listen and type the spelling:</p>
+        <div class="answer-row">
+          <input id="answerInput" type="text" placeholder="Type spelling here" autocomplete="off" autocapitalize="off" spellcheck="false" />
+          <button id="submitBtn" class="submit" title="Submit (Enter)">Submit</button>
+        </div>
+        <div id="feedback" class="feedback"></div>
+      </section>
+
+      <section class="info-section" id="infoSection">
+        <div><strong>Word:</strong> <span id="wordReveal" class="hidden-word">(hidden)</span></div>
+        <div><strong>Part of Speech:</strong> <span id="posText">-</span></div>
+        <div><strong>Origin:</strong> <span id="originText">-</span></div>
+        <div><strong>Definition:</strong> <span id="defText">-</span></div>
+      </section>
+
+      <section class="nav-section">
+        <button id="prevBtn" title="Previous (P)">Previous</button>
+        <button id="skipBtn" title="Skip (S)">Skip</button>
+        <button id="nextBtn" title="Next (N)">Next</button>
+      </section>
+    </main>
+
+    <section class="summary-panel hidden" id="summaryPanel">
+      <h2>Quiz Summary</h2>
+      <div class="summary-stats" id="summaryStats"></div>
+      <div class="missed-wrapper">
+        <h3>Missed Words</h3>
+        <ul id="missedList"></ul>
+      </div>
+      <div class="summary-actions">
+        <button id="retryMissedBtn">Retry Missed Only</button>
+        <button id="restartFullBtn">Restart Full Quiz</button>
+        <button id="closeSummaryBtn">Close</button>
+      </div>
+    </section>
+  </div>
+  <script src="spelling-quiz.js"></script>
+</body>
+</html>
