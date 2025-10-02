@@ -30,7 +30,6 @@ The following shortcuts have been disabled/removed:
 | D | Speak definition |
 | S | Skip current word |
 | L | Toggle auto‑play word setting |
-| R | Restart full quiz |
 
 (Buttons remain available for playing word, POS, origin, definition, and navigating.)
 

@@ -5,7 +5,7 @@
 (function(){
   const VERSION = 2;
   const STORAGE_KEY = 'advSpellingQuizStateV2';
-  const compliments = ["Excellent!","Great job!","Outstanding!","Brilliant!","Impressive!","You're on fire!","Superb!","Fantastic!","Nicely done!","Keep it up!"]; 
+  const compliments = ["Excellent!","Great job!","Outstanding!","Brilliant!","Impressive!","Bravo!","You're on fire!","Superb!","Fantastic!","Nicely done!","Keep it up!","Well done!","You're amazing!","Marvelous!","Spectacular!,Wonderful","You're a star!","phenominal!","You're crushing it","You're unstoppable!","You're a rockstar!","You're nailing it!"];
 
   // Elements
   const el = id => document.getElementById(id);
@@ -96,7 +96,7 @@
   function randomShuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]]; } return arr; }
 
   async function loadWords(){
-    const res = await fetch('input-words.txt');
+    const res = await fetch('input-words-lists/input-words.txt');
     const text = await res.text();
     words = text.split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
     if(!state.order.length || state.order.length !== words.length){
@@ -330,9 +330,7 @@
       case 'enter': submitAnswer(); break;
       case 'o': playOrigin(); break;
       case 'd': playDefinition(); break;
-      case 's': skipQuestion(); break;
       case 'l': state.settings.autoPlay = !state.settings.autoPlay; autoPlayToggle.checked = state.settings.autoPlay; saveState(); break;
-      case 'r': restart(); break;
     }
   }
 
