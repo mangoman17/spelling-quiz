@@ -22,4 +22,5 @@ It should have below fatures
 - Export / Import progress (JSON download/upload)
 - When we go the next word, can you move typing cursor at the input text box
 - Keyboard shortcuts (Enter=submit, space=play word, A=play all, N/P navigation)
+- Dont create shortcut for Restart button
 - End-of-quiz summary page (review missed words, retry missed only)
