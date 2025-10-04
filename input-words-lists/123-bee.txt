@@ -429,10 +429,10 @@ paparazzi
 pumpernickel
 pogrom
 bursitis
-pâtisserie
+patisserie
 cycads
 sarsaparilla
-maître d'
+maitre d
 cannelloni
 boulangerie
 bronchitis
@@ -442,9 +442,9 @@ baklava
 corbels
 trebuchets
 Kilimanjaro
-fräulein
-protégé
-hors d'oeuvres
+fraulein
+protege
+hors doeuvres
 maquisards
 Aubusson
 Charolais
