@@ -96,7 +96,11 @@
   function randomShuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]]; } return arr; }
 
   async function loadWords(){
-    const res = await fetch('input-words-lists/input-words.txt');
+
+    const fileName = document.getElementById('fileName').value.trim();
+    document.getElementById('headerText').textContent = "Spelling Quiz - Level " + fileName;
+
+    const res = await fetch('input-words-lists/' + fileName + '-bee.txt');
     const text = await res.text();
     words = text.split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
     if(!state.order.length || state.order.length !== words.length){

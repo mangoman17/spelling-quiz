@@ -7,9 +7,14 @@
   <link rel="stylesheet" href="spelling-quiz.css" />
 </head>
 <body>
+
+  <!-- UPDATE FILE NAME HERE, set the value 1, 2, 3 OR 123 -->
+  <input value="1" type="text" id="fileName" name="fileName" hidden="true"/>
+
   <div class="app-root" id="appRoot">
     <header class="app-header">
-      <h1>Spelling Quiz</h1>
+      <h1 id="headerText">Spelling Quiz</h1>
+      
       <div class="toolbar" id="settingsToolbar">
         <button id="restartBtn" title="Restart (R)">⟳ Restart</button>
         <label><input type="checkbox" id="shuffleToggle" /> Shuffle</label>
