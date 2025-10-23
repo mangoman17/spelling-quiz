@@ -87,8 +87,8 @@
     settings: {
       shuffle: false,
       autoPlay: false,
-      darkMode: false,
-      advanceDelay: '2000'
+      darkMode: true,
+      advanceDelay: '3000'
     },
     order: [],
     completed: false

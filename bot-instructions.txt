@@ -1,4 +1,5 @@
 Make a spelling app with the words from the script "input-words-lists/bee-words.json". The app should contain an option to pronounce the word, tell the origin country of the word, tell the part of speech, and the definition all in audio and text. The player should get the word to try and spell the word in a text box and have the option to submit the word that they spelled in the text box. I the word the player types in is wrong then the app must tell the correct answer and move on to the next question but if the player types in the right spelling then the app must give a motivational compliment and move on to the next question.
+
 It should have below features
 - Shuffle mode (random order) + Restart button
 - Accuracy tracking (score %, correct/incorrect counts, streaks, end summary)
@@ -8,7 +9,7 @@ It should have below features
 - Load words dynamically from "input-words-lists/bee-words.json" instead of embedding (so you can edit the file without changing JS)
 - Export / Import progress (JSON download/upload)
 - When we go the next word, can you move typing cursor at the input text box
-- Keyboard shortcut to submit the answer as "Enter"
+- Keyboard shortcut to submit the answer as "Enter"Ω
 - Save and load progress from local storage
 - Let user choose the level of words (e.g. 1-bee, 2-bee, 3-bee) from JSON file
 - End-of-quiz summary page (review missed words, retry missed only)
