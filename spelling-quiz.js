@@ -86,7 +86,7 @@
     results: {},
     settings: {
       shuffle: false,
-      autoPlay: false,
+      autoPlay: true,
       darkMode: true,
       advanceDelay: '3000'
     },
