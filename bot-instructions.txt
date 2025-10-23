@@ -1,26 +1,14 @@
-Generate web application which will read the words from this "input-words.txt", which will have following features.
-- Option to pronounce the word
-- Option to play the part of speech
-- Option to play the origin of the word
-- Option to play the meaning of the word
-- Option to display correct spelling after 1st incorrect attempt
-- Initially word should be hidden and user should type the word's correct spelling, and it should check if the spelling entered is right or wrong
-- It should show the progress with number of words completed
-- It should save the user progress, even if the browser has closed or server is down
-
-
-
-
-make a spelling app with the words from the script "input-words.txt". The app should contain an option to pronounce the word, tell the origin country of the word, tell the part of speech, and the definition all in audio and text. The player should get the word to try and spell the word in a text box and have the option to submit the word that they spelled in the text box. I the word the player types in is wrong then the app must tell the correct answer and move on to the next question but if the player types in the right spelling then the app must give a motivational compliment and move on to the next question.
-It should have below fatures
+Make a spelling app with the words from the script "input-words-lists/bee-words.json". The app should contain an option to pronounce the word, tell the origin country of the word, tell the part of speech, and the definition all in audio and text. The player should get the word to try and spell the word in a text box and have the option to submit the word that they spelled in the text box. I the word the player types in is wrong then the app must tell the correct answer and move on to the next question but if the player types in the right spelling then the app must give a motivational compliment and move on to the next question.
+It should have below features
 - Shuffle mode (random order) + Restart button
 - Accuracy tracking (score %, correct/incorrect counts, streaks, end summary)
 - Auto-play word on each new question (toggle)
 - Adjustable auto-advance delay (e.g., 1s / 2s / manual)
 - Dark mode toggle
-- Load words dynamically from input-words.txt instead of embedding (so you can edit the file without changing JS)
+- Load words dynamically from "input-words-lists/bee-words.json" instead of embedding (so you can edit the file without changing JS)
 - Export / Import progress (JSON download/upload)
 - When we go the next word, can you move typing cursor at the input text box
-- Keyboard shortcuts (Enter=submit, space=play word, A=play all, N/P navigation)
-- Dont create shortcut for Restart button
+- Keyboard shortcut to submit the answer as "Enter"
+- Save and load progress from local storage
+- Let user choose the level of words (e.g. 1-bee, 2-bee, 3-bee) from JSON file
 - End-of-quiz summary page (review missed words, retry missed only)

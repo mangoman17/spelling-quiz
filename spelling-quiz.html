@@ -3,18 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Advanced Spelling Quiz</title>
+  <title>Spelling Quiz App</title>
   <link rel="stylesheet" href="spelling-quiz.css" />
 </head>
 <body>
-
-  <!-- UPDATE FILE NAME HERE, set the value 1, 2, 3 OR 123 -->
-  <input value="1" type="text" id="fileName" name="fileName" hidden="true"/>
-
   <div class="app-root" id="appRoot">
     <header class="app-header">
       <h1 id="headerText">Spelling Quiz</h1>
-      
       <div class="toolbar" id="settingsToolbar">
         <button id="restartBtn" title="Restart (R)">⟳ Restart</button>
         <label><input type="checkbox" id="shuffleToggle" /> Shuffle</label>
@@ -28,6 +23,9 @@
             <option value="3000">3s</option>
           </select>
         </label>
+        <label>Level:
+          <select id="levelSelect"></select>
+        </label>
         <button id="exportBtn" title="Export Progress">⬇ Export</button>
         <label class="import-label">⬆ Import <input type="file" id="importFile" accept="application/json" hidden /></label>
       </div>
@@ -40,7 +38,6 @@
       </div>
       <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
     </header>
-
     <main class="main-area" id="mainArea">
       <section class="prompt-controls">
         <div class="buttons-row">
@@ -51,7 +48,6 @@
           <button id="playAllBtn" class="accent" title="Play All (A)">▶ Play All</button>
         </div>
       </section>
-
       <section class="answer-section">
         <p class="instruction">Listen and type the spelling:</p>
         <div class="answer-row">
@@ -60,21 +56,18 @@
         </div>
         <div id="feedback" class="feedback"></div>
       </section>
-
       <section class="info-section" id="infoSection">
         <div><strong>Word:</strong> <span id="wordReveal" class="hidden-word">(hidden)</span></div>
         <div><strong>Part of Speech:</strong> <span id="posText">-</span></div>
         <div><strong>Origin:</strong> <span id="originText">-</span></div>
         <div><strong>Definition:</strong> <span id="defText">-</span></div>
       </section>
-
       <section class="nav-section">
         <button id="prevBtn" title="Previous (P)">Previous</button>
         <button id="skipBtn" title="Skip (S)">Skip</button>
         <button id="nextBtn" title="Next (N)">Next</button>
       </section>
     </main>
-
     <section class="summary-panel hidden" id="summaryPanel">
       <h2>Quiz Summary</h2>
       <div class="summary-stats" id="summaryStats"></div>
@@ -92,3 +85,4 @@
   <script src="spelling-quiz.js"></script>
 </body>
 </html>
+
