@@ -1,0 +1,72 @@
+app:
+  bee:
+#    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
+    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/regional-words/
+    output-filename: output.json
+    dictionary-api-enabled: false
+    dictionary-api-url: https://api.dictionaryapi.dev/api/v2/entries/en/
+#    dictionary-api-url: "https://od-api-sandbox.oxforddictionaries.com/api/v2"
+#    dictionary-api-app-id: f3224629
+#    dictionary-api-app-key: 0eda5e4e115711d9dc81ae799b82dc78
+
+    alphabet-groups:
+      - A,B,C
+      - D,E,F
+      - G,H,I
+      - J,K,L
+      - M,N,O
+      - P,Q,R
+      - S,T,U
+      - V,W,X
+      - Y,Z
+    special-characters:
+      - �: a
+      - �: e
+      - �: i
+      - �: o
+      - �: u
+      - �: a
+      - �: e
+      - �: i
+      - �: o
+      - �: u
+      - �: n
+      - �: u
+      - �: c
+      - �: A
+      - �: E
+      - �: I
+      - �: O
+      - �: U
+      - �: a
+      - �: e
+      - �: i
+      - �: o
+      - �: u
+      - �: n
+      - �: u
+      - �: c
+      - �: B
+      - �: O
+      - �: o
+      - �: A
+      - �: a
+      - �: A
+      - �: a
+      - ?: o
+      - ?: O
+      - ?: S
+      - ?: s
+      - ?: Z
+      - ?: z
+      - ?: L
+      - ?: l
+      - ?: Z
+      - ?: z
+      - ?: C
+      - ?: c
+      - ?: D
+      - ?: d
+      - ?: T
+      - ?: t
+      - ?: R
