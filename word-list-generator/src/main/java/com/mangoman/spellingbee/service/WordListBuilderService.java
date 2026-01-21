@@ -60,8 +60,10 @@ public class WordListBuilderService implements CommandLineRunner {
                 .toList());
 
             Collections.sort(wordLevels);
-            FileUtils.write(new File(beeConfig.getParentDirectory() + beeConfig.getOutputFileName()),
-                objectMapper.writeValueAsString(wordLevels), StandardCharsets.UTF_8, false);
+            FileUtils.write(new File(beeConfig.getOutputFileName()),
+                objectMapper.writerWithDefaultPrettyPrinter().writeValueAsString(wordLevels),
+                StandardCharsets.UTF_8, false);
+            log.info("Created output file: {}", beeConfig.getOutputFileName());
         } else {
             log.warn("No files found in the directory: {}", beeConfig.getParentDirectory());
         }
@@ -87,9 +89,6 @@ public class WordListBuilderService implements CommandLineRunner {
                 .map(entry -> {
                     List<String> key = entry.getKey();
                     Collections.sort(key);
-                    String wordLevel = fileName + "-" + key.stream()
-                        .map(Object::toString)
-                        .collect(Collectors.joining(","));
 
                     List<WordDetail> wordDetails = entry.getValue().stream()
                         .map(word -> WordUtil.replaceSpecialCharacters(word, beeConfig.getSpecialCharacters()))
@@ -98,6 +97,12 @@ public class WordListBuilderService implements CommandLineRunner {
 
                     wordDetails = new ArrayList<>(wordDetails);
                     Collections.sort(wordDetails);
+
+                    String wordLevel = fileName + " - " + key.stream()
+                        .map(Object::toString)
+                        .collect(Collectors.joining(","))
+                        + String.format(" [%d]", wordDetails.size());
+
                     return new WordLevel(wordLevel, wordDetails);
                 })
                 .toList();

@@ -2,7 +2,7 @@ app:
   bee:
 #    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
     parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/regional-words/
-    output-filename: output.json
+    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-words-lists/regional-words.json
     dictionary-api-enabled: false
     dictionary-api-url: https://api.dictionaryapi.dev/api/v2/entries/en/
 #    dictionary-api-url: "https://od-api-sandbox.oxforddictionaries.com/api/v2"
