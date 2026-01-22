@@ -3,15 +3,15 @@
 app:
   bee:
 
-    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/regional-words/
-    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-words-lists/regional-words.json
+    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-words/
+    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-words/all-bee.json
 
 #    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
 #    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/output.json
 
     allowed-file-extension: .txt
 
-    dictionary-api-enabled: true
+    dictionary-api-enabled: false
 
 #    dictionary-api-url: "https://od-api-sandbox.oxforddictionaries.com/api/v2"
 #    dictionary-api-app-id: f3224629
@@ -39,6 +39,32 @@ app:
       - S,T,U
       - V,W,X
       - Y,Z
+#      - A
+#      - B
+#      - C
+#      - D
+#      - E
+#      - F
+#      - G
+#      - H
+#      - I
+#      - J
+#      - K
+#      - L
+#      - M
+#      - N
+#      - O
+#      - P
+#      - Q
+#      - R
+#      - S
+#      - T
+#      - U
+#      - V
+#      - W
+#      - X
+#      - Y
+#      - Z
 
 
 logging:

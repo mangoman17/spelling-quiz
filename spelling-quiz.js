@@ -116,7 +116,7 @@
   function randomShuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]]; } return arr; }
 
   async function loadBeeWordsJson() {
-    const res = await fetch('input-word-list/regional-words/regional-words-separated.json');
+    const res = await fetch('input-word-list/regional-words/separated/regional-words-separated.json');
     beeWordsData = await res.json();
     levelMap.clear();
     beeWordsData.forEach(levelObj => {

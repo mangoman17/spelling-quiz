@@ -8,7 +8,7 @@ import org.springframework.boot.builder.SpringApplicationBuilder;
 @SpringBootApplication
 public class BeeWordsGeneratorApplication {
 
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) {
         new SpringApplicationBuilder(BeeWordsGeneratorApplication.class)
             .run(args);
     }
