@@ -1,10 +1,11 @@
-
+logging:
+  level:
+    root: INFO
 
 app:
   bee:
-
-    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-words/
-    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-words/all-bee.json
+    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-bee/all-bee/
+    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-bee/all-bee/all-bee.json
 
 #    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
 #    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/output.json
@@ -30,15 +31,22 @@ app:
     json-path-for-part-of-speech: $[0].meanings[0].partOfSpeech
 
     alphabet-groups:
-      - A,B,C
-      - D,E,F
-      - G,H,I
-      - J,K,L
-      - M,N,O
-      - P,Q,R
-      - S,T,U
-      - V,W,X
-      - Y,Z
+      - A,B
+      - C,D
+      - E,F,G,H
+      - I,J,K,L,M
+      - N,O,P,Q
+      - R,S
+      - T,U,V,W,X,Y,Z
+#      - A,B,C
+#      - D,E,F
+#      - G,H,I
+#      - J,K,L
+#      - M,N,O
+#      - P,Q,R
+#      - S,T,U
+#      - V,W,X
+#      - Y,Z
 #      - A
 #      - B
 #      - C
@@ -65,8 +73,3 @@ app:
 #      - X
 #      - Y
 #      - Z
-
-
-logging:
-  level:
-    root: INFO

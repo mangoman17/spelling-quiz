@@ -2,9 +2,9 @@
   "level" : "1-bee - A,B,C [224]",
   "words" : [ {
     "word" : "Amish",
-    "partOfSpeech" : "ABCDEF-POS",
-    "origin" : "ABCDEF-Origin",
-    "definition" : "ABCDEF-Definition",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
     "successfulFetch" : false
   }, {
     "word" : "Arthurian",

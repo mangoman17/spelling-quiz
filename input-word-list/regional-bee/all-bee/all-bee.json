@@ -1,5 +1,5 @@
 [ {
-  "level" : "all-bee - A [269]",
+  "level" : "all-bee - A,B [405]",
   "words" : [ {
     "word" : "Acadians",
     "partOfSpeech" : "Unknown",
@@ -62,6 +62,72 @@
     "successfulFetch" : false
   }, {
     "word" : "Aten",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bactrian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Barnevelder",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bavarian cream",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Belgravia",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bellatrix",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bengal",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Berber",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bramantesque",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Brigadoon",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Broccolini",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Bundt",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -1614,75 +1680,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - B [136]",
-  "words" : [ {
-    "word" : "Bactrian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Barnevelder",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Bavarian cream",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Belgravia",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Bellatrix",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Bengal",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Berber",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Bramantesque",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Brigadoon",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Broccolini",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Bundt",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "babka",
     "partOfSpeech" : "Unknown",
@@ -2435,7 +2432,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - C [322]",
+  "level" : "all-bee - C,D [486]",
   "words" : [ {
     "word" : "Canopus",
     "partOfSpeech" : "Unknown",
@@ -2534,6 +2531,54 @@
     "successfulFetch" : false
   }, {
     "word" : "Cretaceous",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Dalmatian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Demeter",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Dianthus",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Disneyfication",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Doppler",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Dorking",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Dramamine",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Dudley",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -4368,57 +4413,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - D [164]",
-  "words" : [ {
-    "word" : "Dalmatian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Demeter",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Dianthus",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Disneyfication",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Doppler",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Dorking",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Dramamine",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Dudley",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "da capo",
     "partOfSpeech" : "Unknown",
@@ -5357,7 +5351,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - E [151]",
+  "level" : "all-bee - E,F,G,H [488]",
   "words" : [ {
     "word" : "Ecuador",
     "partOfSpeech" : "Unknown",
@@ -5384,6 +5378,156 @@
     "successfulFetch" : false
   }, {
     "word" : "Eurocentric",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "FLOTUS",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Fahrenheit",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Farsi",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Florentine",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Franciscan",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Freudian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gallic",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gemara",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gemini",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gnostic",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Godspeed",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Goliath",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gothamite",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Gregorian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Halifax",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Hathor",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Hawaiian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Heian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Highlands",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Hiroshima",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Hitchcockian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Holocaust",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Holstein",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Honolulu",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Hungary",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -6264,45 +6408,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - F [134]",
-  "words" : [ {
-    "word" : "FLOTUS",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Fahrenheit",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Farsi",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Florentine",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Franciscan",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Freudian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "facade",
     "partOfSpeech" : "Unknown",
@@ -7071,57 +7176,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - G [101]",
-  "words" : [ {
-    "word" : "Gallic",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Gemara",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Gemini",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Gnostic",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Godspeed",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Goliath",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Gothamite",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Gregorian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "gab",
     "partOfSpeech" : "Unknown",
@@ -7680,75 +7734,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - H [102]",
-  "words" : [ {
-    "word" : "Halifax",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Hathor",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Hawaiian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Heian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Highlands",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Hiroshima",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Hitchcockian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Holocaust",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Holstein",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Honolulu",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Hungary",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "habeas corpus",
     "partOfSpeech" : "Unknown",
@@ -8297,7 +8282,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - I [86]",
+  "level" : "all-bee - I,J,K,L,M [395]",
   "words" : [ {
     "word" : "Icarian",
     "partOfSpeech" : "Unknown",
@@ -8318,6 +8303,102 @@
     "successfulFetch" : false
   }, {
     "word" : "Isle Royale",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Jurassic",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Kildare",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Krakatoa",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Lancasterian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "MIDI",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Mancunian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Martian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Mennonites",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Merlin",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Mesopotamian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Michaelmas",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Michigander",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Miranda",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Motrin",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Munich",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Mylar",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -8814,15 +8895,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - J [34]",
-  "words" : [ {
-    "word" : "Jurassic",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "jacamar",
     "partOfSpeech" : "Unknown",
@@ -9021,21 +9093,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - K [33]",
-  "words" : [ {
-    "word" : "Kildare",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Krakatoa",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "kaftan",
     "partOfSpeech" : "Unknown",
@@ -9218,15 +9275,6 @@
     "successfulFetch" : false
   }, {
     "word" : "kung pao",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - L [85]",
-  "words" : [ {
-    "word" : "Lancasterian",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -9731,81 +9779,6 @@
     "successfulFetch" : false
   }, {
     "word" : "lyricist",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - M [157]",
-  "words" : [ {
-    "word" : "MIDI",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Mancunian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Martian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Mennonites",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Merlin",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Mesopotamian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Michaelmas",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Michigander",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Miranda",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Motrin",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Munich",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Mylar",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -10682,7 +10655,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - N [53]",
+  "level" : "all-bee - N,O,P,Q [432]",
   "words" : [ {
     "word" : "Namibian",
     "partOfSpeech" : "Unknown",
@@ -10715,6 +10688,102 @@
     "successfulFetch" : false
   }, {
     "word" : "Nubia",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Oceanian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Odysseus",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Oglala",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Orion",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Osloite",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Paleozoic",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Panama",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Parcheesi",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Parmesan",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Peloponnesian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Pierre",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Pisces",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Plumeria",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Podunk",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Pomeranian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "QWERTY",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -10997,39 +11066,6 @@
     "successfulFetch" : false
   }, {
     "word" : "nuzzer",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - O [70]",
-  "words" : [ {
-    "word" : "Oceanian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Odysseus",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Oglala",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Orion",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Osloite",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -11420,69 +11456,6 @@
     "successfulFetch" : false
   }, {
     "word" : "ozone",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - P [286]",
-  "words" : [ {
-    "word" : "Paleozoic",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Panama",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Parcheesi",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Parmesan",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Peloponnesian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Pierre",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Pisces",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Plumeria",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Podunk",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Pomeranian",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -13143,15 +13116,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - Q [23]",
-  "words" : [ {
-    "word" : "QWERTY",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "quadriceps",
     "partOfSpeech" : "Unknown",
@@ -13286,7 +13250,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - R [140]",
+  "level" : "all-bee - R,S [426]",
   "words" : [ {
     "word" : "Realtor",
     "partOfSpeech" : "Unknown",
@@ -13307,6 +13271,72 @@
     "successfulFetch" : false
   }, {
     "word" : "Rubicon",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Scamozzi",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Seminole",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "September",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Shenandoah",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Shetland",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Sirius",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Sitona",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Sothic",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Spaniel",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Styrofoam",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Sumatran",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -14123,75 +14153,6 @@
     "successfulFetch" : false
   }, {
     "word" : "rustication",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - S [286]",
-  "words" : [ {
-    "word" : "Scamozzi",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Seminole",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "September",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Shenandoah",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Shetland",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Sirius",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Sitona",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Sothic",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Spaniel",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Styrofoam",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Sumatran",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -15848,7 +15809,7 @@
     "successfulFetch" : false
   } ]
 }, {
-  "level" : "all-bee - T [174]",
+  "level" : "all-bee - T,U,V,W,X,Y,Z [372]",
   "words" : [ {
     "word" : "Tasmanian",
     "partOfSpeech" : "Unknown",
@@ -15887,6 +15848,60 @@
     "successfulFetch" : false
   }, {
     "word" : "Truckee",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Ukrainian",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Vatican",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Vulcan",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Walter Mitty",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Weimaraner",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Wiccan",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Winnebago",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Yorkshire",
+    "partOfSpeech" : "Unknown",
+    "origin" : "Unknown",
+    "definition" : "Unknown",
+    "successfulFetch" : false
+  }, {
+    "word" : "Yoruba",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -16893,15 +16908,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - U [42]",
-  "words" : [ {
-    "word" : "Ukrainian",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "ubiquity",
     "partOfSpeech" : "Unknown",
@@ -17144,21 +17150,6 @@
     "successfulFetch" : false
   }, {
     "word" : "uvula",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - V [85]",
-  "words" : [ {
-    "word" : "Vatican",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Vulcan",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
     "definition" : "Unknown",
@@ -17661,33 +17652,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - W [50]",
-  "words" : [ {
-    "word" : "Walter Mitty",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Weimaraner",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Wiccan",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Winnebago",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "waggery",
     "partOfSpeech" : "Unknown",
@@ -17964,21 +17928,6 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - Y [8]",
-  "words" : [ {
-    "word" : "Yorkshire",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
-  }, {
-    "word" : "Yoruba",
-    "partOfSpeech" : "Unknown",
-    "origin" : "Unknown",
-    "definition" : "Unknown",
-    "successfulFetch" : false
   }, {
     "word" : "yabbies",
     "partOfSpeech" : "Unknown",
@@ -18015,10 +17964,7 @@
     "origin" : "Unknown",
     "definition" : "Unknown",
     "successfulFetch" : false
-  } ]
-}, {
-  "level" : "all-bee - Z [13]",
-  "words" : [ {
+  }, {
     "word" : "zeitgeist",
     "partOfSpeech" : "Unknown",
     "origin" : "Unknown",
