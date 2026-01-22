@@ -229,10 +229,11 @@
 
   async function submitAnswer(){
     if(state.completed) return;
-    const user = answerInput.value.trim();
+    const user = answerInput.value.trim().replace(/\s/g, '');
     const w = currentWord();
+    const wordForComparison = currentWord().replace(/\s/g, '');
     const data = await fillInfo(true);
-    const correct = user.toLowerCase() === w.toLowerCase();
+    const correct = user.toLowerCase() === wordForComparison.toLowerCase();
     recordResult(correct);
     if(correct){
       const compliment = compliments[Math.floor(Math.random()*compliments.length)];
