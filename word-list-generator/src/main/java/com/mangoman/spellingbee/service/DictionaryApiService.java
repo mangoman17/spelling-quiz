@@ -1,10 +1,11 @@
 package com.mangoman.spellingbee.service;
 
-import com.google.gson.JsonArray;
-import com.google.gson.JsonObject;
-import com.google.gson.JsonParser;
+import com.jayway.jsonpath.DocumentContext;
+import com.jayway.jsonpath.JsonPath;
 import com.mangoman.spellingbee.config.model.BeeConfig;
+import com.mangoman.spellingbee.constant.BeeConstants;
 import com.mangoman.spellingbee.model.WordDetail;
+import com.mangoman.spellingbee.util.WordUtil;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -21,13 +22,6 @@ import java.nio.charset.StandardCharsets;
 @AllArgsConstructor
 public class DictionaryApiService {
 
-    private static final String UNKNOWN = "Unknown";
-    private static final String ORIGIN = "origin";
-    private static final String MEANINGS = "meanings";
-    private static final String PART_OF_SPEECH = "partOfSpeech";
-    private static final String DEFINITIONS = "definitions";
-    private static final String DEFINITION = "definition";
-
     private final BeeConfig beeConfig;
 
     private final HttpClient httpClient;
@@ -35,50 +29,72 @@ public class DictionaryApiService {
     public WordDetail fetchWordDetail(String word) {
 
         if (!beeConfig.isDictionaryApiEnabled()) {
-            log.debug("Dictionary API is disabled. {}", word);
-            return new WordDetail(word, UNKNOWN, UNKNOWN, UNKNOWN, false);
+            log.info("Dictionary API is disabled. {}", word);
+            return new WordDetail(word, BeeConstants.UNKNOWN, BeeConstants.UNKNOWN, BeeConstants.UNKNOWN, false);
         }
+
+        String requestedUri = beeConfig.getDictionaryApiUrl().replace(
+            BeeConstants.PLACE_HOLDER_WORD,
+            URLEncoder.encode(word, StandardCharsets.UTF_8));
+        log.debug("Fetching word detail for word: {}. requestUri {}", word, requestedUri);
 
         try {
             HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(beeConfig.getDictionaryApiUrl() + URLEncoder.encode(word, StandardCharsets.UTF_8)))
+                .uri(URI.create(requestedUri))
                 .GET()
                 .build();
 
-            HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
-            if (response.statusCode() == 200) {
-                JsonArray arr = JsonParser.parseString(response.body()).getAsJsonArray();
-                if (arr != null && !arr.isEmpty()) {
-                    JsonObject entry = arr.get(0).getAsJsonObject();
-                    String partOfSpeech = "";
-                    String definition = "";
-                    String origin = entry.has(ORIGIN) ? entry.get(ORIGIN).getAsString() : UNKNOWN;
-                    if (entry.has(MEANINGS)) {
-                        JsonArray meanings = entry.getAsJsonArray(MEANINGS);
-                        if (meanings != null && !meanings.isEmpty()) {
-                            JsonObject meaning = meanings.get(0).getAsJsonObject();
-                            partOfSpeech = meaning.has(PART_OF_SPEECH) ? meaning.get(PART_OF_SPEECH).getAsString() : "";
-                            JsonArray definitions = meaning.getAsJsonArray(DEFINITIONS);
-                            if (definitions != null && !definitions.isEmpty()) {
-                                JsonObject defObj = definitions.get(0).getAsJsonObject();
-                                definition = defObj.has(DEFINITION) ? defObj.get(DEFINITION).getAsString() : "";
-                            }
-                        }
-                    }
-                    WordDetail wordDetail = new WordDetail(word, partOfSpeech, origin, definition, true);
-                    log.info("Word details for word: {} - {}", word, wordDetail);
+            HttpResponse<String> httpResponse = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
+            if (httpResponse != null && httpResponse.statusCode() == 200 && httpResponse.body() != null) {
+                WordDetail wordDetail = getWordDetailFromResponse(word, httpResponse.body());
+                log.debug("Word fetched successfully for word: {} - {}", word, wordDetail);
+                log.info("Word fetched successfully for word: {}", word);
                     return wordDetail;
-                }
+            } else {
+                log.warn("Could not fetch details for word: {}. httpStatus: {}", word,
+                    WordUtil.nullable(() -> httpResponse.statusCode(), null));
+                return getEmptyWordDetail(word);
             }
-            log.error("Could not fetch details for word: {}. Status Code: {}, Response Body: {}", word, response.statusCode(), response.body());
-            return getEmptyWordDetail(word);
         } catch (Exception e) {
-            log.error("Error fetching details for word: {}", word, e);
+            log.warn("Error fetching details for word: {}. requestUri: {}", word, requestedUri, e);
             return getEmptyWordDetail(word);
+        } finally {
+            try {
+                Thread.sleep(beeConfig.getDictionaryApiWaitDelayMs());
+            } catch (InterruptedException ie) {
+                log.error("Thread interrupted while waiting between API calls.", ie);
+                Thread.currentThread().interrupt();
+            }
         }
     }
 
+    private WordDetail getWordDetailFromResponse(String word, String responseBody) {
+
+        DocumentContext jsonContext = JsonPath.parse(responseBody);
+
+        String origin = getDataFromJsonPath(word, responseBody, jsonContext, beeConfig.getJsonPathForOrigin());
+        String definition = getDataFromJsonPath(word, responseBody, jsonContext, beeConfig.getJsonPathForDefinition());
+        String partOfSpeech = getDataFromJsonPath(word, responseBody, jsonContext, beeConfig.getJsonPathForPartOfSpeech());
+
+        return WordDetail.builder()
+            .word(word)
+            .isSuccessfulFetch(true)
+            .origin(origin)
+            .definition(definition)
+            .partOfSpeech(partOfSpeech)
+            .build();
+    }
+
     private WordDetail getEmptyWordDetail(String word) {
-        return new WordDetail(word, UNKNOWN, UNKNOWN, UNKNOWN, false);
+        return new WordDetail(word, BeeConstants.UNKNOWN, BeeConstants.UNKNOWN, BeeConstants.UNKNOWN, false);
+    }
+
+    private String getDataFromJsonPath(String word, String responseBody, DocumentContext jsonContext, String jsonPath) {
+        try {
+            return WordUtil.nullable(() -> jsonContext.read(jsonPath), BeeConstants.UNKNOWN);
+        } catch (Exception e) {
+            log.warn("Could not read data from JSON path. word: {}, jsonPath: {}, responseBody: {}", word, responseBody, jsonPath, e);
+            return BeeConstants.UNKNOWN;
+        }
     }
 }

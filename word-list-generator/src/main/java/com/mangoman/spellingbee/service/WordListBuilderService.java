@@ -46,6 +46,7 @@ public class WordListBuilderService implements CommandLineRunner {
         List<File> files = Arrays.stream(parentDirectory.listFiles())
             .filter(File::isFile)
             .filter(File::exists)
+            .filter(file -> file.getName().endsWith(beeConfig.getAllowedFileExtension()))
             .toList();
 
         if (!files.isEmpty()) {
@@ -69,7 +70,6 @@ public class WordListBuilderService implements CommandLineRunner {
         }
 
         System.exit(0);
-
     }
 
     private List<WordLevel> processFile(File file) {
@@ -79,7 +79,10 @@ public class WordListBuilderService implements CommandLineRunner {
             String fileName = fullFileName.contains(".") ?
                 fullFileName.substring(0, fullFileName.lastIndexOf('.')) : fullFileName;
 
-            List<String> words = readFile(file);
+            List<String> words = readFile(file).stream()
+                .map(WordUtil::replaceSpecialCharacters)
+                .toList();
+
             MDC.put("wordCount", String.valueOf(words.size()));
             log.info("Starting to process the file: {} with {} words", fullFileName, words.size());
 
@@ -91,7 +94,6 @@ public class WordListBuilderService implements CommandLineRunner {
                     Collections.sort(key);
 
                     List<WordDetail> wordDetails = entry.getValue().stream()
-                        .map(word -> WordUtil.replaceSpecialCharacters(word, beeConfig.getSpecialCharacters()))
                         .map(dictionaryApiService::fetchWordDetail)
                         .toList();
 

@@ -1,13 +1,33 @@
+
+
 app:
   bee:
-#    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
+
     parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/regional-words/
     output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-words-lists/regional-words.json
-    dictionary-api-enabled: false
-    dictionary-api-url: https://api.dictionaryapi.dev/api/v2/entries/en/
+
+#    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
+#    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/output.json
+
+    allowed-file-extension: .txt
+
+    dictionary-api-enabled: true
+
 #    dictionary-api-url: "https://od-api-sandbox.oxforddictionaries.com/api/v2"
 #    dictionary-api-app-id: f3224629
 #    dictionary-api-app-key: 0eda5e4e115711d9dc81ae799b82dc78
+#    json-path-for-origin: TBD
+#    json-path-for-definition: TBD
+#    json-path-for-part-of-speech: TBD
+
+    # Free dictionary: https://dictionaryapi.dev/
+    dictionary-api-url: https://api.dictionaryapi.dev/api/v2/entries/en/<WORD>
+    dictionary-api-wait-delay-ms: 500
+    dictionary-api-app-id: NA
+    dictionary-api-app-key: NA
+    json-path-for-origin: $[0].origin
+    json-path-for-definition: $[0].meanings[0].definitions[0].definition
+    json-path-for-part-of-speech: $[0].meanings[0].partOfSpeech
 
     alphabet-groups:
       - A,B,C
@@ -19,54 +39,8 @@ app:
       - S,T,U
       - V,W,X
       - Y,Z
-    special-characters:
-      - �: a
-      - �: e
-      - �: i
-      - �: o
-      - �: u
-      - �: a
-      - �: e
-      - �: i
-      - �: o
-      - �: u
-      - �: n
-      - �: u
-      - �: c
-      - �: A
-      - �: E
-      - �: I
-      - �: O
-      - �: U
-      - �: a
-      - �: e
-      - �: i
-      - �: o
-      - �: u
-      - �: n
-      - �: u
-      - �: c
-      - �: B
-      - �: O
-      - �: o
-      - �: A
-      - �: a
-      - �: A
-      - �: a
-      - ?: o
-      - ?: O
-      - ?: S
-      - ?: s
-      - ?: Z
-      - ?: z
-      - ?: L
-      - ?: l
-      - ?: Z
-      - ?: z
-      - ?: C
-      - ?: c
-      - ?: D
-      - ?: d
-      - ?: T
-      - ?: t
-      - ?: R
+
+
+logging:
+  level:
+    root: INFO

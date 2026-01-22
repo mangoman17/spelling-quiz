@@ -17,11 +17,8 @@ public class WordLevel implements Comparable<WordLevel> {
 
     @Override
     public int compareTo(WordLevel that) {
-        if (that == null || that.level == null) {
+        if (that == null) {
             return 1;
-        };
-        if(this.level == null) {
-            return -1;
         }
         return this.level.compareTo(that.level);
     }

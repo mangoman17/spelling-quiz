@@ -1,11 +1,13 @@
 package com.mangoman.spellingbee.model;
 
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.ToString;
 
 @Data
+@Builder
 @NoArgsConstructor
 @AllArgsConstructor
 public class WordDetail implements Comparable<WordDetail> {
@@ -17,11 +19,8 @@ public class WordDetail implements Comparable<WordDetail> {
 
     @Override
     public int compareTo(WordDetail that) {
-        if (that == null || that.word == null) {
+        if (that == null) {
             return 1;
-        };
-        if(this.word == null) {
-            return -1;
         }
         return this.word.compareTo(that.word);
     }
