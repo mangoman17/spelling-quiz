@@ -190,14 +190,16 @@
   function speak(text){ if(!('speechSynthesis' in window)||!text) return; const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; window.speechSynthesis.speak(u); }
   function queueSpeak(lines){ if(!('speechSynthesis' in window)) return; window.speechSynthesis.cancel(); let d=0; lines.forEach(line=>{ if(!line) return; const u=new SpeechSynthesisUtterance(line); u.lang='en-US'; setTimeout(()=>window.speechSynthesis.speak(u), d); d+= Math.max(900, line.split(' ').length*250); }); }
 
-  async function fillInfo(revealWord=false){
-    const w = currentWord();
-    const data = getWordDetails(w);
+  async function fillInfo(word, revealWord=false){
+    const data = getWordDetails(word);
+
+    posText.textContent = data.partOfSpeech || '-';
+    originText.textContent = data.origin || '-';
+    defText.textContent = data.definition || '(definition unavailable)';
+
     if(revealWord){
-      wordReveal.textContent = w; wordReveal.classList.add('revealed');
-      posText.textContent = data.partOfSpeech || '-';
-      originText.textContent = data.origin || '-';
-      defText.textContent = data.definition || '(definition unavailable)';
+      wordReveal.textContent = word;
+      wordReveal.classList.add('revealed');
     }
     return data;
   }
@@ -232,7 +234,7 @@
     const user = answerInput.value.trim().replace(/\s/g, '');
     const w = currentWord();
     const wordForComparison = currentWord().replace(/\s/g, '');
-    const data = await fillInfo(true);
+    const data = await fillInfo(w, true);
     const correct = user.toLowerCase() === wordForComparison.toLowerCase();
     recordResult(correct);
     if(correct){
@@ -256,7 +258,11 @@
     }, parseInt(state.settings.advanceDelay,10));
   }
 
-  function currentWord(){ return words[ order[state.index] ]; }
+  function currentWord() {
+    const word = words[ order[state.index] ];
+    fillInfo(word, false);
+    return word;
+  }
 
   function nextQuestion(){
     if(state.index < order.length -1){
