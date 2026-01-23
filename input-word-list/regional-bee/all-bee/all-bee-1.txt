@@ -49,7 +49,9 @@ annotate
 anoint
 ante
 anthropology
+anticipation
 antiseptic
+apologetic
 apology
 apparel
 apparently
@@ -67,7 +69,6 @@ aswoon
 atomic
 atonement
 atrophy
-decline
 attempt
 attendee
 attitude
@@ -137,6 +138,7 @@ capitalist
 captivated
 capture
 caramel
+cargo
 carnation
 carnival
 carriage
@@ -201,8 +203,6 @@ context
 contraction
 contradictory
 contrite
-repentant
-apologetic
 contusion
 conundrum
 convention
@@ -214,6 +214,7 @@ copperhead
 corgi
 corkscrew
 cornily
+courteous
 cranium
 creed
 criteria
@@ -231,6 +232,7 @@ daisy
 dawdle
 debris
 debunk
+decline
 decor
 definitely
 delta
@@ -242,10 +244,9 @@ derby
 descent
 detail
 detestable
+devoid
 dialect
 dicey
-risky
-unpredictable
 digression
 dillydally
 disaster
@@ -388,7 +389,6 @@ fraying
 freakishly
 freegan
 freight
-cargo
 fribble
 frisket
 frock
@@ -410,9 +410,8 @@ gawkers
 gazette
 generalization
 genteel
-polite
-courteous
 ghastly
+ghostly
 giggle
 gist
 gizzard
@@ -420,7 +419,6 @@ glacier
 glint
 glossary
 gnarled
-twisted
 gnome
 Godspeed
 goober
@@ -499,6 +497,7 @@ intellectual
 intermission
 intertidal
 intricate
+intuitive
 invasive
 iris
 irrigation
@@ -619,6 +618,7 @@ necessity
 nerfing
 nervily
 newbie
+nimble
 nirvana
 nocturnal
 nominee
@@ -634,11 +634,13 @@ obliterate
 oblong
 oboe
 obscure
+ocket
 octopus
 olympiad
 omega
 omission
 onion
+oppressively
 optician
 opulent
 oracle
@@ -691,6 +693,7 @@ plummet
 poised
 polarized
 policy
+polite
 portal
 portrait
 portrayal
@@ -700,9 +703,6 @@ preclude
 predator
 predicament
 premonition
-unconscious
-intuitive
-anticipation
 previous
 primitive
 primrose
@@ -715,6 +715,7 @@ profiteer
 prone
 proposal
 propulsion
+prosaic
 prosperous
 protein
 proxy
@@ -763,6 +764,7 @@ remnants
 remorseful
 renewable
 renovating
+repentant
 resemble
 residue
 respite
@@ -775,8 +777,8 @@ riddance
 riffraff
 righteous
 rigorous
+risky
 riviera
-ocket
 rotary
 row
 rubric
@@ -849,14 +851,11 @@ spangled
 spatula
 specificity
 spectral
-ghostly
 spiteful
 splurge
 spreadsheet
 sprite
 spry
-vigorously
-nimble
 squabble
 squeamish
 squelch
@@ -867,27 +866,12 @@ stampede
 stance
 standee
 steampunk
-
-
-
-
-
-
-
-
-
-
-
-
-
 stencil
 stereotypical
 sterling
 sternum
 stewardship
 stodgy
-devoid
-prosaic
 stomach
 storm
 stowaway
@@ -909,7 +893,6 @@ sustain
 swannery
 sweepstakes
 sweltering
-oppressively
 sword
 sympathy
 talent
@@ -955,9 +938,11 @@ trustee
 tubers
 tunnel
 tutorial
+twisted
 unabridged
 unbeknownst
 uncle
+unconscious
 undercroft
 undertake
 underwhelmed
@@ -966,6 +951,7 @@ unfurl
 unheeded
 universal
 university
+unpredictable
 uppercut
 urgency
 useful
@@ -981,6 +967,7 @@ vendors
 venue
 versatile
 version
+vigorously
 vindictive
 vinegar
 vineyard
@@ -1026,5 +1013,5 @@ yeanling
 yippee
 yonder
 yoo-hoo
-yore z
+yore
 zither

@@ -4,8 +4,6 @@ ablation
 ablaut
 abnegation
 abominable
-horrible
-loathsome
 abrogate
 abscess
 abscond
@@ -22,9 +20,6 @@ acquisition
 acral
 acuity
 acumen
-keenness
-discernment
-shrewdness
 acupuncture
 adiaphorism
 Adirondack
@@ -43,7 +38,6 @@ affluent
 affogato
 afghan
 aficionado
-enthusiastic
 agalma
 agarita
 agate
@@ -89,6 +83,7 @@ analepsis
 analgesia
 anastomosis
 anatomical
+anatomy
 anchorage
 ancillary
 anemic
@@ -178,8 +173,6 @@ auburn
 aughts
 augment
 augury
-divination
-phenomena
 auklet
 aureole
 auricular
@@ -218,7 +211,6 @@ bereavement
 beret
 bermudas
 beseech
-implore
 besieged
 besmirch
 bethesda
@@ -248,8 +240,6 @@ boiserie
 boisterous
 bolivar
 bona fide
-genuine
-legitimate
 bonobo
 boomslang
 boondoggle
@@ -265,6 +255,7 @@ Bramantesque
 bravado
 breviloquence
 Brigadoon
+brilliantly
 Broccolini
 brockage
 brogue
@@ -272,7 +263,7 @@ bromide
 brontophobia
 bruja
 bruxism
-clenching
+bubbly
 bubonic
 buffa
 bulgogi
@@ -281,6 +272,7 @@ bulwark
 Bundt
 bungalow
 buoyancy
+buoyant
 bureau
 burglarious
 burgoo
@@ -341,7 +333,6 @@ caucho
 caudex
 causal
 caustic
-incisive
 cauterize
 cavalcade
 cayenne
@@ -364,7 +355,6 @@ chamotte
 chancellor
 chaperonage
 charcuterie
-delicatessen
 charismatic
 charlatan
 château
@@ -388,7 +378,6 @@ cilantro
 Cincinnati
 circadian
 circuitous
-meandering
 circumflex
 circumstantial
 civet
@@ -399,7 +388,7 @@ clandestine
 clarion
 clavichord
 clemency
-compassion
+clenching
 cloture
 coalescence
 coaxation
@@ -427,7 +416,9 @@ comminatory
 commiserative
 commissioner
 commodious
+commonplace
 commove
+compassion
 compendium
 con forza
 concision
@@ -493,8 +484,6 @@ crith
 cruciferous
 cryogenic
 cryptic
-enigmatic
-mysterious
 cudgel
 cum laude
 cumbersome
@@ -508,7 +497,6 @@ cutis
 cyanosis
 cybernetics
 cygnet
-juvenile
 cynicism
 da capo
 dace
@@ -538,10 +526,12 @@ declension
 declination
 decurion
 defiant
+defiant
 deglaciation
 deja vu
 delectable
 deleterious
+delicatessen
 deliquesce
 delirium
 deltoidal
@@ -589,6 +579,7 @@ diphthong
 diptych
 dirigible
 discernment
+discernment
 discombobulate
 discountenance
 discreetly
@@ -596,12 +587,16 @@ discretionary
 disembogue
 disjunct
 Disneyfication
+disobedient
+disorderly
 disparate
+displeasure
 disproportionate
 dissemble
 dissolution
 dissonance
 distraught
+divination
 dodecahedron
 dogana
 doldrums
@@ -631,7 +626,6 @@ dyspeptic
 dystopia
 ebenaceous
 ebullience
-exuberance
 eburnean
 echidna
 ectoplasm
@@ -641,7 +635,6 @@ educand
 Edwardian
 efface
 effervescent
-bubbly
 efflux
 effraction
 effusive
@@ -657,10 +650,13 @@ empanada
 emulsify
 en masse
 encomium
+enigmatic
+enormous
 ensconced
 ensorcell
 ensued
 entente
+enthusiastic
 entrails
 environs
 epaxial
@@ -697,12 +693,12 @@ eustress
 Evactor
 evacuees
 evanescent
-short-lived
 evo-devo
 evzone
 ex libris
 exaugural
 excelsior
+excessive
 excision
 excoriate
 execrable
@@ -712,7 +708,6 @@ existential
 exodus
 exogenous
 exorbitant
-excessive
 expatiate
 expectorant
 expediency
@@ -726,6 +721,7 @@ extemporaneous
 extenuating
 extravasate
 extrorse
+exuberance
 facetious
 facile
 faconne
@@ -779,6 +775,7 @@ focaccia
 follicle
 fontina
 forbivorous
+foreshadows
 fortissimo
 fractur
 Franciscan
@@ -792,7 +789,6 @@ Freudian
 frison
 fritillary
 frittata
-omelet
 froward
 fructiferous
 frugivore
@@ -824,6 +820,7 @@ Gemini
 genealogical
 geniture
 genome
+genuine
 geocaching
 geriatric
 germane
@@ -870,8 +867,6 @@ gyro
 habeas corpus
 habiliments
 hackneyed
-trite
-commonplace
 hadith
 hagiographer
 halal
@@ -881,7 +876,6 @@ halocline
 haplography
 harangue
 harbinger
-foreshadows
 harrier
 Hathor
 hauberk
@@ -910,7 +904,7 @@ Hiroshima
 histrionics
 Hitchcockian
 hoity-toity
-pompous
+Hollywood
 holmium
 Holocaust
 hologram
@@ -920,6 +914,7 @@ homeostasis
 homester
 homiletics
 Honolulu
+horrible
 humectant
 humerus
 humidistat
@@ -940,10 +935,8 @@ idiosyncratic
 illative
 illicitly
 illustrious
-notably
-brilliantly
-outstanding
 imago
+immense
 immolate
 immortality
 impasse
@@ -954,6 +947,7 @@ imperious
 impetus
 implacable
 implicative
+implore
 imponderabilia
 impoverish
 imprecatory
@@ -962,6 +956,7 @@ impromptu
 incessant
 incinerate
 incisiform
+incisive
 incitive
 inclement
 incompetent
@@ -993,6 +988,7 @@ interrogative
 intersperse
 inveterate
 inviolable
+inviolable
 iridescent
 Iroquois
 irrevocable
@@ -1018,12 +1014,12 @@ jingoism
 jitney
 jocularity
 joie de vivre
-buoyant
 jornada
 judicious
 julienne
 juliet
 Jurassic
+juvenile
 juvenilia
 juvia
 juxtapose
@@ -1034,10 +1030,10 @@ karaoke
 karst
 katharobic
 katsu
+keenness
 kerchief
 Kildare
 kinesiology
-anatomy
 kiskadee
 klippe
 koto
@@ -1071,6 +1067,7 @@ leery
 legalese
 legato
 legerity
+legitimate
 lemniscus
 lerot
 leviathan
@@ -1088,6 +1085,7 @@ literatim
 lithium
 lithophone
 litmus
+loathsome
 lobectomy
 lobotomy
 locavore
@@ -1101,6 +1099,7 @@ loutrophoros
 lovage
 luculent
 ludicrous
+lukewarmness
 lumen
 luthier
 lutrine
@@ -1133,6 +1132,7 @@ matriculation
 matsutake
 mawkish
 mea culpa
+meandering
 mecca
 mediocrity
 medusa
@@ -1196,6 +1196,7 @@ Mylar
 myocarditis
 myoglobin
 myopic
+mysterious
 mythopoeic
 nabobs
 Namibian
@@ -1213,9 +1214,10 @@ neuroticism
 Newfoundland
 nicad
 nitrate
+no-goodnik
 nocive
 noctambulist
-no-goodnik
+noisily
 nomancy
 nomenclature
 nomophobia
@@ -1224,6 +1226,7 @@ nonchalance
 nonvolatile
 Norovirus
 Nostradamus
+notably
 notoriety
 novemdecillion
 noxious
@@ -1244,6 +1247,7 @@ obsecration
 obsolete
 obstetrician
 obstinacy
+obstinately
 obstreperous
 occultation
 Oceanian
@@ -1260,8 +1264,10 @@ okapi
 oleo
 olfactory
 olingo
+omelet
 omnilegent
 omniscient
+one-sidedly
 onus
 oompah
 opacity
@@ -1283,6 +1289,8 @@ ossuary
 ostensibly
 osteopath
 ottoman
+outcast
+outstanding
 oxalis
 pabulum
 pagoda
@@ -1309,7 +1317,6 @@ parbuckle
 Parcheesi
 parfleche
 pariah
-outcast
 parlay
 Parmesan
 parochial
@@ -1364,6 +1371,7 @@ pervenche
 pestilence
 petroleum
 phantasmagoria
+phenomena
 phenotype
 philosophize
 philtrum
@@ -1425,6 +1433,7 @@ pomegranate
 Pomeranian
 pomology
 pomposity
+pompous
 pongee
 pontiff
 populace
@@ -1463,8 +1472,6 @@ probative
 procrustean
 procurement
 prodigious
-enormous
-immense
 proem
 profligacy
 profundity
@@ -1525,10 +1532,6 @@ rapturous
 rariora
 rasorial
 raucous
-noisily
-unrestrained
-rowdy
-disorderly
 ravioli
 reagent
 realgar
@@ -1538,10 +1541,6 @@ rebab
 rebarbative
 reboation
 recalcitrant
-obstinately
-defiant
-stubbornly
-disobedient
 reciprocity
 reconcilable
 reconnoiter
@@ -1574,6 +1573,7 @@ replevin
 replicate
 repository
 reprieve
+reprimand
 reprisal
 Requiem
 requisition
@@ -1607,6 +1607,7 @@ rote
 rotogravure
 rotulet
 roustabout
+rowdy
 Rubicon
 rudiments
 rugose
@@ -1616,7 +1617,6 @@ sabbatical
 sabermetrics
 sacrament
 sacrosanct
-inviolable
 sailage
 salat
 salience
@@ -1681,6 +1681,8 @@ shenanigans
 Shetland
 shirk
 shoji
+short-lived
+shrewdness
 sieve
 sijo
 simpatico
@@ -1745,6 +1747,7 @@ stratosphere
 striation
 stricture
 stridency
+stubbornly
 Styrofoam
 subjugate
 subliminal
@@ -1826,7 +1829,6 @@ tentacled
 tenue
 tenurial
 tepidity
-lukewarmness
 tercentenary
 terminus
 terra-cotta
@@ -1848,7 +1850,6 @@ thyme
 tiffany
 tiffin
 Tinseltown
-Hollywood
 titian
 titration
 tomfoolery
@@ -1895,10 +1896,12 @@ trigeminal
 triglycerides
 trillium
 triste
+trite
 trituration
 trophic
 troubadour
 Truckee
+truthfulness
 trygon
 tsk-tsked
 tubular
@@ -1926,22 +1929,20 @@ ultradian
 umbelliferous
 umbilical
 umbrage
-displeasure
 una corda
 unchristened
 unctuous
 ungulate
 unilaterally
-one-sidedly
 unilocular
 univocal
 unmoored
 unravel
 unremitting
+unrestrained
 unsurpassed
 untenable
 upbraid
-reprimand
 upsilon
 ursine
 usurper
@@ -1982,7 +1983,6 @@ ventifact
 ventricle
 ventriloquy
 veracity
-truthfulness
 verbena
 verboten
 verism

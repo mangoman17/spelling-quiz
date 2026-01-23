@@ -65,6 +65,7 @@ ancien regime
 andouille
 anemone
 angiitis
+angrage
 aniseikonia
 Anno Hegirae
 anomaliped
@@ -108,7 +109,6 @@ baccate
 bagwyn
 bahr
 bailiwick
-jurisdiction
 balata
 balbriggan
 baleen
@@ -162,6 +162,7 @@ bouleversement
 boutade
 bozzetto
 Braeburn
+bravery
 brouhaha
 brume
 bruschetta
@@ -171,9 +172,9 @@ Bunyanesque
 burelage
 burgee
 Burkinabe
+ca'canny
 cabochon
 cabotage
-ca'canny
 cacaxte
 cachexia
 cacoethes
@@ -264,6 +265,7 @@ coulibiac
 coulisse
 coulrophobia
 coup de grace
+courageous
 courgette
 couverture
 creances
@@ -288,8 +290,6 @@ demurrage
 Dene
 dentifrice
 derring-do
-courageous
-bravery
 Deseret
 desiccate
 Devanagari
@@ -298,7 +298,6 @@ dhole
 dhurrie
 diapason
 diaphanous
-transparent
 Djibouti
 domnei
 doxycycline
@@ -435,8 +434,8 @@ hangul
 hapalonychia
 haupia
 hebdomadal
-heiau
 hei-tiki
+heiau
 hellebore
 hemorrhage
 hennin
@@ -493,6 +492,7 @@ jocote
 joropo
 Jumada
 Jungian
+jurisdiction
 kakapo
 kaleidoscope
 kalimba
@@ -526,7 +526,6 @@ kyphoplasty
 La Tene
 laccolith
 lanceolate
-angrage
 Latinxua
 lebensraum
 leberwurst
@@ -615,6 +614,7 @@ neophyte
 Ner Tamid
 nescience
 Nethinim
+ni-Vanuatu
 Nicoise
 nidicolous
 nimiety
@@ -622,7 +622,6 @@ niminy-piminy
 nisi
 nisus
 nival
-ni-Vanuatu
 niveau
 nodosity
 notturno
@@ -807,6 +806,7 @@ sciolistic
 sclaff
 scobiform
 scrofula
+secret.
 seine
 selah
 semaphore
@@ -853,7 +853,6 @@ succorance
 Sufi
 supercilious
 surreptitious
-secret.
 svarabhakti
 Svengali
 swainsona
@@ -864,9 +863,9 @@ taal
 tachycardia
 tachyon
 taedium vitae
+tam-o'-shanter
 tamari
 tambour
-tam-o'-shanter
 tanager
 tandoori
 tannined
@@ -924,6 +923,7 @@ toril
 tourelle
 tournedos
 towhee
+transparent
 trichinosis
 triduum
 trillado
