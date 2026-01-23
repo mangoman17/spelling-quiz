@@ -526,7 +526,6 @@ declension
 declination
 decurion
 defiant
-defiant
 deglaciation
 deja vu
 delectable
@@ -578,7 +577,6 @@ diocese
 diphthong
 diptych
 dirigible
-discernment
 discernment
 discombobulate
 discountenance
@@ -987,7 +985,6 @@ interred
 interrogative
 intersperse
 inveterate
-inviolable
 inviolable
 iridescent
 Iroquois
