@@ -1,0 +1,3155 @@
+[
+  {
+    "level": "1-bee (Removed in 2027)",
+    "words": [
+      {
+        "word": "adhesion",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The action or process of sticking or clinging to a surface or object."
+      },
+      {
+        "word": "adversaria",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A miscellaneous collection of notes, remarks, or writings; a commonplace book."
+      },
+      {
+        "word": "affront",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "An action or remark that causes outrage or offense."
+      },
+      {
+        "word": "algae",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Simple, nonflowering, typically aquatic plants including seaweeds and many single-celled forms."
+      },
+      {
+        "word": "anime",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A style of Japanese film and television animation."
+      },
+      {
+        "word": "ante",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A stake put up by a player in poker before receiving cards."
+      },
+      {
+        "word": "apology",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A regretful acknowledgment of an offense or failure."
+      },
+      {
+        "word": "astonish",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To surprise or impress someone greatly."
+      },
+      {
+        "word": "atomic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Relating to an atom or atoms, or to nuclear energy."
+      },
+      {
+        "word": "backgammon",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "A board game for two players in which pieces are moved according to the roll of dice."
+      },
+      {
+        "word": "badger",
+        "partOfSpeech": "noun",
+        "origin": "Unknown",
+        "definition": "A heavily built, omnivorous nocturnal mammal of the weasel family; also to repeatedly ask or annoy."
+      },
+      {
+        "word": "bias",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Prejudice in favor of or against one thing, person, or group compared with another."
+      },
+      {
+        "word": "blooper",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "An embarrassing error, especially one made in public or on a broadcast."
+      },
+      {
+        "word": "calendar",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A chart or series of pages showing the days, weeks, and months of a particular year."
+      },
+      {
+        "word": "caramel",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Sugar or syrup heated until it turns brown, used as a flavoring or coloring for food or drink."
+      },
+      {
+        "word": "carnival",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "A traveling amusement show or a festive period of public revelry."
+      },
+      {
+        "word": "caterpillar",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The larva of a butterfly or moth, having a segmented wormlike body."
+      },
+      {
+        "word": "chortle",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To laugh in a breathy, gleeful way; a sound expressive of pleasure or exultation."
+      },
+      {
+        "word": "chowder",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A thick, rich soup containing fish, clams, or corn with potatoes and onions."
+      },
+      {
+        "word": "clowder",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A group of cats."
+      },
+      {
+        "word": "compatriots",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Fellow citizens or nationals of a country."
+      },
+      {
+        "word": "corgi",
+        "partOfSpeech": "noun",
+        "origin": "Welsh",
+        "definition": "A dog of a short-legged Welsh breed with foxlike ears."
+      },
+      {
+        "word": "crocodile",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A large predatory semiaquatic reptile with long jaws and armored skin."
+      },
+      {
+        "word": "crux",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A pivotal point that requires a resolution; the decisive or most important point at issue."
+      },
+      {
+        "word": "curfew",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A regulation requiring people to remain indoors between specified hours."
+      },
+      {
+        "word": "dawdle",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To take more time doing something than is needed; to loiter."
+      },
+      {
+        "word": "debris",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Scattered fragments, typically of something wrecked or destroyed."
+      },
+      {
+        "word": "decor",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "The furnishing and decoration of a room."
+      },
+      {
+        "word": "descent",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "An action of moving downward, dropping, or falling; also family origin."
+      },
+      {
+        "word": "dillydally",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To waste time through aimless wandering or indecision."
+      },
+      {
+        "word": "dispatch",
+        "partOfSpeech": "verb",
+        "origin": "Italian",
+        "definition": "To send off to a destination or for a purpose (also spelled despatch)."
+      },
+      {
+        "word": "dreadlocks",
+        "partOfSpeech": "noun",
+        "origin": "Jamaican English",
+        "definition": "A hairstyle in which the hair is washed but not combed and twisted while wet into tight braids or ringlets."
+      },
+      {
+        "word": "eerily",
+        "partOfSpeech": "adverb",
+        "origin": "Old English",
+        "definition": "In a strange and frightening manner."
+      },
+      {
+        "word": "Einstein",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "A genius, named after the physicist Albert Einstein."
+      },
+      {
+        "word": "element",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A fundamental part or aspect of something abstract, or a basic chemical substance."
+      },
+      {
+        "word": "endure",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To suffer something painful or difficult patiently; to remain in existence."
+      },
+      {
+        "word": "entrée",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "The main course of a meal."
+      },
+      {
+        "word": "epoxy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A strong adhesive or resin formed by polymerization."
+      },
+      {
+        "word": "extinct",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Having no living members; no longer in existence."
+      },
+      {
+        "word": "factorial",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The product of an integer and all the integers below it."
+      },
+      {
+        "word": "ferret",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A domesticated polecat kept as a pet or used for catching rabbits."
+      },
+      {
+        "word": "filar",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of, relating to, or having a thread or threads."
+      },
+      {
+        "word": "filbert",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A cultivated hazelnut."
+      },
+      {
+        "word": "financier",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A person concerned in the management of large amounts of money on behalf of governments or other large organizations."
+      },
+      {
+        "word": "fission",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The action of dividing or splitting something into two or more parts."
+      },
+      {
+        "word": "fleetness",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "The quality of being fast and nimble in movement."
+      },
+      {
+        "word": "foosball",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "Table soccer played with figures mounted on rotating rods."
+      },
+      {
+        "word": "funnel",
+        "partOfSpeech": "noun",
+        "origin": "Old Occitan",
+        "definition": "A tube or pipe that is wide at the top and narrow at the bottom, used for guiding liquid or powder into a small opening."
+      },
+      {
+        "word": "graham",
+        "partOfSpeech": "adjective",
+        "origin": "American English",
+        "definition": "Made of whole-wheat flour, named after Sylvester Graham."
+      },
+      {
+        "word": "haggle",
+        "partOfSpeech": "verb",
+        "origin": "Old Norse",
+        "definition": "To dispute or bargain persistently, especially over the cost of something."
+      },
+      {
+        "word": "hangar",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A covered and usually enclosed area or a large shed for housing and repairing aircraft."
+      },
+      {
+        "word": "headlong",
+        "partOfSpeech": "adverb",
+        "origin": "Middle English",
+        "definition": "With the head foremost; in a rush or with reckless haste."
+      },
+      {
+        "word": "hydra",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A many-headed serpent in Greek mythology, or a small freshwater polyp."
+      },
+      {
+        "word": "hydrant",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An upright water pipe with a nozzle to which a fire hose can be attached."
+      },
+      {
+        "word": "iceberg",
+        "partOfSpeech": "noun",
+        "origin": "Dutch",
+        "definition": "A large floating mass of ice detached from a glacier or ice sheet and carried out to sea."
+      },
+      {
+        "word": "jersey",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A knitted garment with long sleeves, worn over the upper body; a shirt worn by a sports team member."
+      },
+      {
+        "word": "kiwi",
+        "partOfSpeech": "noun",
+        "origin": "Maori",
+        "definition": "A flightless New Zealand bird with hairlike feathers, or an edible fruit with fuzzy brown skin and green flesh."
+      },
+      {
+        "word": "kudos",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Praise and honor received for an achievement."
+      },
+      {
+        "word": "lactose",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A sugar present in milk."
+      },
+      {
+        "word": "lumbar",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to the lower part of the back."
+      },
+      {
+        "word": "lupine",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to or resembling a wolf; also a flowering plant of the pea family."
+      },
+      {
+        "word": "macaw",
+        "partOfSpeech": "noun",
+        "origin": "Portuguese",
+        "definition": "A large, long-tailed, brightly colored parrot native to Central and South America."
+      },
+      {
+        "word": "magician",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A person with magic powers or skilled in performing magic tricks."
+      },
+      {
+        "word": "marooned",
+        "partOfSpeech": "adjective",
+        "origin": "Spanish",
+        "definition": "Left trapped and isolated in an inaccessible place, especially an island."
+      },
+      {
+        "word": "maximum",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "As great, high, or intense as possible or permitted."
+      },
+      {
+        "word": "mayhem",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Violent or damaging disorder; chaos."
+      },
+      {
+        "word": "mince",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To cut up or grind food into very small pieces."
+      },
+      {
+        "word": "munchkin",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A small person or child, originally from L. Frank Baum's 'The Wonderful Wizard of Oz'."
+      },
+      {
+        "word": "newbie",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "An inexperienced newcomer to a particular activity or field."
+      },
+      {
+        "word": "onion",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "An edible bulb with a pungent taste and smell, composed of several concentric layers."
+      },
+      {
+        "word": "organelle",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Any of a number of organized or specialized structures within a living cell."
+      },
+      {
+        "word": "overweening",
+        "partOfSpeech": "adjective",
+        "origin": "Old English",
+        "definition": "Showing excessive confidence or pride; arrogant."
+      },
+      {
+        "word": "paisley",
+        "partOfSpeech": "noun",
+        "origin": "Scottish",
+        "definition": "A distinctive intricate pattern of curved feather-shaped figures based on an Indian pine-cone design."
+      },
+      {
+        "word": "partridge",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A short-tailed game bird with mainly brown plumage."
+      },
+      {
+        "word": "penguin",
+        "partOfSpeech": "noun",
+        "origin": "Unknown",
+        "definition": "A large flightless seabird of the Southern Hemisphere with black upper parts and white underparts."
+      },
+      {
+        "word": "peony",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A herbaceous or shrubby plant with large, showy flowers."
+      },
+      {
+        "word": "peruse",
+        "partOfSpeech": "verb",
+        "origin": "Middle English",
+        "definition": "To read something in a manner that is leisurely or attentive."
+      },
+      {
+        "word": "physicists",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Experts in or students of physics."
+      },
+      {
+        "word": "pitiful",
+        "partOfSpeech": "adjective",
+        "origin": "Old French",
+        "definition": "Deserving or arousing pity; pathetically inadequate."
+      },
+      {
+        "word": "placards",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Printed or handwritten notices or signs for public display."
+      },
+      {
+        "word": "purification",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The removal of contaminants from something; the process of making pure."
+      },
+      {
+        "word": "reflect",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "To throw back heat, light, or sound without absorbing it; to think deeply or carefully about."
+      },
+      {
+        "word": "registrar",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "An official responsible for keeping a register or official records."
+      },
+      {
+        "word": "rocket",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "A cylindrical projectile that can be propelled to a great height or distance by the combustion of its contents."
+      },
+      {
+        "word": "satchel",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A bag carried on the shoulder by a long strap and typically closed by a flap."
+      },
+      {
+        "word": "scent",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A distinctive smell, especially one that is pleasant."
+      },
+      {
+        "word": "seize",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To take hold of suddenly and forcibly."
+      },
+      {
+        "word": "sewage",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "Waste water and excrement conveyed in sewers."
+      },
+      {
+        "word": "shamrock",
+        "partOfSpeech": "noun",
+        "origin": "Irish",
+        "definition": "A low-growing cloverlike plant with three-lobed leaves, used as the national emblem of Ireland."
+      },
+      {
+        "word": "simmer",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To stay just below the boiling point while being heated."
+      },
+      {
+        "word": "situation",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A set of circumstances in which one finds oneself; a state of affairs."
+      },
+      {
+        "word": "splurge",
+        "partOfSpeech": "verb",
+        "origin": "American English",
+        "definition": "To spend money freely or extravagantly."
+      },
+      {
+        "word": "spreadsheet",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A computer program or document in which data is arranged in the rows and columns of a grid."
+      },
+      {
+        "word": "squirm",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To wriggle or twist the body from side to side, especially as a result of nervousness or discomfort."
+      },
+      {
+        "word": "stencil",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A thin sheet of cardboard, plastic, or metal with a pattern or letters cut out of it, used to produce a design on a surface."
+      },
+      {
+        "word": "strong",
+        "partOfSpeech": "adjective",
+        "origin": "Old English",
+        "definition": "Having the power to move heavy weights or perform other physically demanding tasks; able to withstand great force."
+      },
+      {
+        "word": "stubble",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The cut stalks of grain plants left sticking out of the ground after the grain is harvested; short, stiff hairs growing on a face."
+      },
+      {
+        "word": "sunflower",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A tall North American plant of the daisy family, with very large golden-rayed flowers."
+      },
+      {
+        "word": "swannery",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A place where swans are bred and kept."
+      },
+      {
+        "word": "sword",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A weapon with a long metal blade and a hilt with a hand guard."
+      },
+      {
+        "word": "talent",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Natural aptitude or skill."
+      },
+      {
+        "word": "terrier",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A small dog of a breed originally used for turning out foxes and other burrowing animals from their lairs."
+      },
+      {
+        "word": "thawed",
+        "partOfSpeech": "adjective",
+        "origin": "Old English",
+        "definition": "Made liquid or soft as a result of warming up from a frozen state."
+      },
+      {
+        "word": "thicket",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A dense group of bushes or trees."
+      },
+      {
+        "word": "thorn",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A stiff, sharp-pointed woody projection on the stem or other part of a plant."
+      },
+      {
+        "word": "throughout",
+        "partOfSpeech": "preposition",
+        "origin": "Old English",
+        "definition": "In every part of a place or object; from beginning to end of an event or period of time."
+      },
+      {
+        "word": "tickled",
+        "partOfSpeech": "adjective",
+        "origin": "Middle English",
+        "definition": "Amused or pleased; lightly touched so as to cause laughter."
+      },
+      {
+        "word": "timber",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "Wood prepared for use in building and carpentry."
+      },
+      {
+        "word": "traverse",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To travel across or through."
+      },
+      {
+        "word": "trendy",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Very fashionable or up to date."
+      },
+      {
+        "word": "trifle",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A thing of little value or importance; also a cold dessert of sponge cake, fruit, and custard."
+      },
+      {
+        "word": "troll",
+        "partOfSpeech": "noun",
+        "origin": "Old Norse",
+        "definition": "A mythical, cave-dwelling being depicted in folklore as either a giant or a dwarf."
+      },
+      {
+        "word": "troop",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A group of soldiers, scouts, or animals moving or acting together."
+      },
+      {
+        "word": "truffle",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A strong-smelling underground fungus esteemed as a culinary delicacy; also a soft chocolate confection."
+      },
+      {
+        "word": "uncle",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The brother of one's father or mother or the husband of one's aunt."
+      },
+      {
+        "word": "unfurl",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To make or become spread out from a rolled or folded state."
+      },
+      {
+        "word": "useful",
+        "partOfSpeech": "adjective",
+        "origin": "Middle English",
+        "definition": "Able to be used for a practical purpose or in several ways."
+      },
+      {
+        "word": "venue",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The place where something happens, especially an organized event such as a concert or conference."
+      },
+      {
+        "word": "vineyard",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A plantation of grapevines, typically producing grapes used in winemaking."
+      },
+      {
+        "word": "volcano",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "A mountain or hill having a crater or vent through which lava, rock fragments, hot vapor, and gas are erupted from the earth's crust."
+      },
+      {
+        "word": "votive",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Performed or done to fulfill a vow or pledge."
+      },
+      {
+        "word": "waiver",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "An act or instance of relinquishing a right or claim."
+      },
+      {
+        "word": "warning",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A statement or event that indicates a possible or impending danger, problem, or other unpleasant situation."
+      },
+      {
+        "word": "wasp",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A social winged insect that has a narrow waist and a sting."
+      },
+      {
+        "word": "wattage",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "An amount of electrical power expressed in watts."
+      },
+      {
+        "word": "welterweight",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A weight class in boxing and other sports between lightweight and middleweight."
+      },
+      {
+        "word": "wharf",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A level quayside area to which a ship may be moored to load and unload."
+      },
+      {
+        "word": "whisk",
+        "partOfSpeech": "verb",
+        "origin": "Old Norse",
+        "definition": "To beat or stir a substance with a light, rapid movement; also a utensil for whipping eggs or cream."
+      },
+      {
+        "word": "zither",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "An instrument that has a shallow horizontal soundboard topped with 30 to 40 strings that are typically plucked by a performer."
+      }
+    ]
+  },
+  {
+    "level": "2-bee (Removed in 2027)",
+    "words": [
+      {
+        "word": "abominable",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Causing moral revulsion; horrible or loathsome."
+      },
+      {
+        "word": "accrual",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The accumulation or increase of something over time, especially payments or benefits."
+      },
+      {
+        "word": "acuity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Sharpness or keenness of thought, vision, or hearing."
+      },
+      {
+        "word": "aerobics",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Vigorous exercises designed to increase cardiovascular efficiency."
+      },
+      {
+        "word": "affable",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Friendly, good-natured, or easy to get along with."
+      },
+      {
+        "word": "afghan",
+        "partOfSpeech": "noun",
+        "origin": "Persian",
+        "definition": "A knitted or crocheted blanket or shawl made of wool."
+      },
+      {
+        "word": "algorithm",
+        "partOfSpeech": "noun",
+        "origin": "Arabic",
+        "definition": "A process or set of rules to be followed in calculations or other problem-solving operations."
+      },
+      {
+        "word": "alma mater",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The school, college, or university that one once attended."
+      },
+      {
+        "word": "amalgam",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "A mixture or blend of different elements, or an alloy of mercury with another metal."
+      },
+      {
+        "word": "analepsis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A literary flashback; the insertion of an earlier event into a narrative."
+      },
+      {
+        "word": "analgesia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The inability to feel pain while still conscious."
+      },
+      {
+        "word": "anemic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Suffering from anemia; lacking in color, spirit, or vitality (also spelled anaemic)."
+      },
+      {
+        "word": "anglophile",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A person who is fond of or greatly admires England or Britain."
+      },
+      {
+        "word": "anxiety",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A feeling of worry, nervousness, or unease, typically about an imminent event or uncertain outcome."
+      },
+      {
+        "word": "apiary",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A place where bees and beehives are kept for honey production."
+      },
+      {
+        "word": "argot",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "The jargon or slang of a particular group or class."
+      },
+      {
+        "word": "artesian",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "Relating to or denoting a well bored perpendicularly into water-bearing strata lying at an angle, so that natural pressure produces a constant supply of water."
+      },
+      {
+        "word": "ascetic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Characterized by or suggesting the practice of severe self-discipline and abstention from all forms of indulgence."
+      },
+      {
+        "word": "assure",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To tell someone something positively or confidently to dispel any doubts."
+      },
+      {
+        "word": "asylum",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The protection granted by a nation to someone who has left their native country as a political refugee; a place of shelter."
+      },
+      {
+        "word": "ataxia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The loss of full control of bodily movements."
+      },
+      {
+        "word": "atlatl",
+        "partOfSpeech": "noun",
+        "origin": "Nahuatl",
+        "definition": "A wooden device used to throw a spear or dart with greater force and speed."
+      },
+      {
+        "word": "attaché",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A person on the staff of an ambassador, typically with a specialized area of responsibility."
+      },
+      {
+        "word": "aubergine",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "An eggplant, or a dark purple color."
+      },
+      {
+        "word": "auburn",
+        "partOfSpeech": "adjective",
+        "origin": "Old French",
+        "definition": "Of a reddish-brown color, especially used of hair."
+      },
+      {
+        "word": "avifauna",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The birds of a particular region, habitat, or geological period."
+      },
+      {
+        "word": "ballyhooed",
+        "partOfSpeech": "verb",
+        "origin": "American English",
+        "definition": "Promoted or publicized with extravagant or sensational claims."
+      },
+      {
+        "word": "benison",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A blessing."
+      },
+      {
+        "word": "beret",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A round, flattish cap of felt or cloth."
+      },
+      {
+        "word": "besmirch",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To damage the reputation of someone or something in the opinion of others; to make dirty."
+      },
+      {
+        "word": "bittern",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A medium-sized wading bird of the heron family known for its booming call."
+      },
+      {
+        "word": "blatant",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Done openly and unashamedly; shamelessly obvious."
+      },
+      {
+        "word": "bruja",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A witch or sorceress in Spanish-speaking cultures."
+      },
+      {
+        "word": "buffa",
+        "partOfSpeech": "adjective",
+        "origin": "Italian",
+        "definition": "Comic, especially relating to comic opera (opera buffa)."
+      },
+      {
+        "word": "bulgur",
+        "partOfSpeech": "noun",
+        "origin": "Turkish",
+        "definition": "A cereal food made from the cracked parboiled groats of wheat (also spelled bulghur)."
+      },
+      {
+        "word": "cadge",
+        "partOfSpeech": "verb",
+        "origin": "Scottish",
+        "definition": "To ask for or obtain something to which one is not strictly entitled; to beg or sponge."
+      },
+      {
+        "word": "caftan",
+        "partOfSpeech": "noun",
+        "origin": "Turkish",
+        "definition": "A long, loose-fitting robe or tunic reaching to the ankles (also spelled kaftan)."
+      },
+      {
+        "word": "callow",
+        "partOfSpeech": "adjective",
+        "origin": "Old English",
+        "definition": "Young and inexperienced; immature."
+      },
+      {
+        "word": "capsule",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A small case or container, especially a round or cylindrical one."
+      },
+      {
+        "word": "carnage",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "The killing of a large number of people."
+      },
+      {
+        "word": "chaperonage",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Guidance or supervision by a chaperone."
+      },
+      {
+        "word": "chemise",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A woman's loose-fitting undergarment or dress hanging straight from the shoulders."
+      },
+      {
+        "word": "Chihuahua",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A very small dog of a smooth-haired, large-eyed breed originating in Mexico."
+      },
+      {
+        "word": "chintzy",
+        "partOfSpeech": "adjective",
+        "origin": "Hindi",
+        "definition": "Cheap and showy; of poor quality."
+      },
+      {
+        "word": "clavichord",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "A small rectangular keyboard instrument producing a soft sound by means of metal blades striking horizontal strings."
+      },
+      {
+        "word": "coeval",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Having the same age or date of origin; contemporary."
+      },
+      {
+        "word": "colic",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Severe, often fluctuating pain in the abdomen caused by intestinal gas or obstruction, especially in babies."
+      },
+      {
+        "word": "connivery",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Secret cooperation in wrongdoing; connivance."
+      },
+      {
+        "word": "consternation",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Feelings of anxiety or dismay, typically at something unexpected."
+      },
+      {
+        "word": "consul",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "An official appointed by a government to live in a foreign city and protect and promote the government's citizens and interests there."
+      },
+      {
+        "word": "cornea",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "The transparent layer forming the front of the eye."
+      },
+      {
+        "word": "cozen",
+        "partOfSpeech": "verb",
+        "origin": "Italian",
+        "definition": "To trick or deceive."
+      },
+      {
+        "word": "crescive",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Characterized by gradual spontaneous growth or development."
+      },
+      {
+        "word": "crinoline",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A stiffened or hooped petticoat worn to make a long skirt stand out."
+      },
+      {
+        "word": "cutis",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The true skin, or dermis."
+      },
+      {
+        "word": "cyanosis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A bluish discoloration of the skin resulting from poor circulation or inadequate oxygenation of the blood."
+      },
+      {
+        "word": "decennial",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Recurring every ten years."
+      },
+      {
+        "word": "defiant",
+        "partOfSpeech": "adjective",
+        "origin": "Old French",
+        "definition": "Showing bold disobedience or resistance."
+      },
+      {
+        "word": "déjà vu",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A feeling of having already experienced the present situation (also spelled déjà vue)."
+      },
+      {
+        "word": "diluent",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A diluting agent or substance."
+      },
+      {
+        "word": "dolma",
+        "partOfSpeech": "noun",
+        "origin": "Turkish",
+        "definition": "A Mediterranean or Middle Eastern dish of spiced rice, meat, or vegetables wrapped in grape or cabbage leaves."
+      },
+      {
+        "word": "domiciled",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Having a permanent legal residence in a specified place."
+      },
+      {
+        "word": "domineering",
+        "partOfSpeech": "adjective",
+        "origin": "Dutch",
+        "definition": "Asserting one's will over another in an arrogant way."
+      },
+      {
+        "word": "educand",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A person who is being educated; a student."
+      },
+      {
+        "word": "efface",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "To erase a mark from a surface; to make oneself appear insignificant or inconspicuous."
+      },
+      {
+        "word": "effraction",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The act of breaking in forcibly, especially burglary."
+      },
+      {
+        "word": "environs",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The surrounding area or district."
+      },
+      {
+        "word": "erubescent",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Reddening or blushing."
+      },
+      {
+        "word": "étude",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A short musical composition designed as a study or exercise to improve technique."
+      },
+      {
+        "word": "excision",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The action of cutting out or removing surgically."
+      },
+      {
+        "word": "exodus",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A mass departure of people."
+      },
+      {
+        "word": "extant",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Still in existence; surviving."
+      },
+      {
+        "word": "facile",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Easily achieved or accomplished; ignoring the true complexities of an issue."
+      },
+      {
+        "word": "fajitas",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A Tex-Mex dish of strips of grilled meat or vegetables served on a flour tortilla."
+      },
+      {
+        "word": "fealty",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A feudal tenant's or vassal's sworn loyalty to a lord."
+      },
+      {
+        "word": "fecund",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Producing or capable of producing an abundance of offspring or new growth; notable for productivity of thought and invention."
+      },
+      {
+        "word": "feign",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To pretend to be affected by a feeling, state, or injury."
+      },
+      {
+        "word": "flagon",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A large container in which drink is served, typically with a handle and spout."
+      },
+      {
+        "word": "flambé",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "Of a food, served covered with flaming liquor."
+      },
+      {
+        "word": "flaneur",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A man who saunters around observing society; an idler or lounger."
+      },
+      {
+        "word": "flavedo",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The colored outer layer of the rind of a citrus fruit."
+      },
+      {
+        "word": "flèche",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A slender spire rising from the ridge of a roof, or a fast running attack in fencing."
+      },
+      {
+        "word": "frazil",
+        "partOfSpeech": "noun",
+        "origin": "Canadian French",
+        "definition": "Soft or amorphous ice formed by the accumulation of ice crystals in turbulent, supercooled water."
+      },
+      {
+        "word": "Freudian",
+        "partOfSpeech": "adjective",
+        "origin": "German",
+        "definition": "Relating to or influenced by Sigmund Freud and his methods of psychoanalysis."
+      },
+      {
+        "word": "frison",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Tangled waste silk from the outside of a cocoon."
+      },
+      {
+        "word": "gaudery",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "Showy finery or ostentatious display."
+      },
+      {
+        "word": "Gemini",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A northern constellation representing the twins Castor and Pollux; the third sign of the zodiac."
+      },
+      {
+        "word": "genome",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "The complete set of genes or genetic material present in a cell or organism."
+      },
+      {
+        "word": "germane",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relevant to a subject under consideration."
+      },
+      {
+        "word": "glazier",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "A person whose profession is fitting glass into windows and doors."
+      },
+      {
+        "word": "golem",
+        "partOfSpeech": "noun",
+        "origin": "Hebrew",
+        "definition": "An artificial, humanlike figure in Jewish folklore endowed with life."
+      },
+      {
+        "word": "grotesqueness",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "The quality of being comically or repulsively ugly or distorted."
+      },
+      {
+        "word": "grouse",
+        "partOfSpeech": "verb",
+        "origin": "Unknown",
+        "definition": "To complain typically with sustained grumbling; also a plump game bird."
+      },
+      {
+        "word": "gudgeon",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A small freshwater fish of the carp family, or a pivot/socket on which a rudder or door turns."
+      },
+      {
+        "word": "gules",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The color red in heraldry."
+      },
+      {
+        "word": "hauberk",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A medieval coat of chain mail."
+      },
+      {
+        "word": "heptad",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A group or set of seven."
+      },
+      {
+        "word": "hinoki",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A Japanese cypress tree valued for its fragrant, durable wood."
+      },
+      {
+        "word": "hoity-toity",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Acting in such a way as to suggest superiority or arrogance; pompous."
+      },
+      {
+        "word": "holmium",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A chemical element of the lanthanide series, a soft silvery-white metallic element."
+      },
+      {
+        "word": "Holocaust",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Destruction or slaughter on a mass scale, especially the genocide of European Jews during World War II."
+      },
+      {
+        "word": "hologram",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A three-dimensional image formed by the interference of light beams from a laser or other coherent light source."
+      },
+      {
+        "word": "holotype",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A single type specimen upon which the description and name of a new species is based."
+      },
+      {
+        "word": "Holstein",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "An animal of a large black-and-white breed of dairy cattle."
+      },
+      {
+        "word": "hyrax",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A small, thickset, herbivorous mammal of Africa and the Middle East resembling a guinea pig."
+      },
+      {
+        "word": "ibuprofen",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A synthetic compound used widely as an analgesic and anti-inflammatory drug."
+      },
+      {
+        "word": "incinerate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "To destroy something, especially waste material, by burning."
+      },
+      {
+        "word": "indict",
+        "partOfSpeech": "verb",
+        "origin": "Anglo-French",
+        "definition": "To formally accuse of or charge with a serious crime."
+      },
+      {
+        "word": "inducement",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A thing that persuades or influences someone to do something."
+      },
+      {
+        "word": "jadeite",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A hard, typically green mineral that is the rarer and more valuable of the two forms of jade."
+      },
+      {
+        "word": "jeepney",
+        "partOfSpeech": "noun",
+        "origin": "Philippine English",
+        "definition": "A small Philippine passenger bus converted from a jeep or four-wheel-drive vehicle."
+      },
+      {
+        "word": "jettison",
+        "partOfSpeech": "verb",
+        "origin": "Anglo-French",
+        "definition": "To throw or drop something from an aircraft or ship; to abandon or discard."
+      },
+      {
+        "word": "jimberjawed",
+        "partOfSpeech": "adjective",
+        "origin": "American English",
+        "definition": "Having a projecting or crooked lower jaw."
+      },
+      {
+        "word": "jingoism",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "Extreme patriotism, especially in the form of aggressive or warlike foreign policy."
+      },
+      {
+        "word": "jitney",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A small bus or car that transports passengers for a small fare."
+      },
+      {
+        "word": "juvenilia",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Works produced by an author or artist while still young."
+      },
+      {
+        "word": "kanban",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A Japanese manufacturing and workflow management system using visual cards to track production."
+      },
+      {
+        "word": "kanji",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A system of Japanese writing using Chinese characters."
+      },
+      {
+        "word": "karst",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "Landscape underlain by limestone which has been eroded by dissolution, producing ridges, sinkholes, and caves."
+      },
+      {
+        "word": "koto",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A traditional Japanese stringed musical instrument with 13 strings stretched over a long hollow board."
+      },
+      {
+        "word": "kugel",
+        "partOfSpeech": "noun",
+        "origin": "Yiddish",
+        "definition": "A baked Jewish pudding or casserole typically made with noodles or potatoes."
+      },
+      {
+        "word": "laity",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Lay people, as distinct from the clergy."
+      },
+      {
+        "word": "lambkin",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A little lamb, or a term of endearment for a young child."
+      },
+      {
+        "word": "larceny",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "The unlawful taking of personal property without the consent of its legal owner; theft."
+      },
+      {
+        "word": "legalese",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "The formal and technical language of legal documents that is often hard to understand."
+      },
+      {
+        "word": "legato",
+        "partOfSpeech": "adverb",
+        "origin": "Italian",
+        "definition": "In a smooth, flowing manner, without breaks between notes."
+      },
+      {
+        "word": "limpa",
+        "partOfSpeech": "noun",
+        "origin": "Swedish",
+        "definition": "A slightly sweet Swedish rye bread often flavored with orange peel and spices."
+      },
+      {
+        "word": "linnet",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A mainly brown and gray finch with a reddish breast and forehead."
+      },
+      {
+        "word": "litmus",
+        "partOfSpeech": "noun",
+        "origin": "Old Norse",
+        "definition": "A dye obtained from certain lichens that turns red under acid conditions and blue under alkaline conditions."
+      },
+      {
+        "word": "lobotomy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A surgical operation involving incision into the prefrontal lobe of the brain."
+      },
+      {
+        "word": "luthier",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A maker of stringed musical instruments such as violins or guitars."
+      },
+      {
+        "word": "mawkish",
+        "partOfSpeech": "adjective",
+        "origin": "Old Norse",
+        "definition": "Sentimental in a feeble or sickly way."
+      },
+      {
+        "word": "melee",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A confused fight, skirmish, or scuffle between individuals."
+      },
+      {
+        "word": "merino",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A breed of sheep prized for its very fine, soft wool."
+      },
+      {
+        "word": "mesial",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Of, in, or directed toward the middle or midline of the body or dental arch."
+      },
+      {
+        "word": "metastasize",
+        "partOfSpeech": "verb",
+        "origin": "Greek",
+        "definition": "Of a cancer, to spread to other sites in the body."
+      },
+      {
+        "word": "millennial",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Denoting or relating to a period of a thousand years, or a person reaching young adulthood in the early 21st century."
+      },
+      {
+        "word": "mochi",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A Japanese rice cake made of glutinous rice pounded into a paste."
+      },
+      {
+        "word": "mordant",
+        "partOfSpeech": "adjective",
+        "origin": "Old French",
+        "definition": "Especially of humor, having or showing a sharp or critical quality; biting."
+      },
+      {
+        "word": "muchacha",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A girl or young woman."
+      },
+      {
+        "word": "mulligan",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "An extra stroke allowed after a poor shot in informal golf; a second chance."
+      },
+      {
+        "word": "myoglobin",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A red protein containing heme that carries and stores oxygen in muscle cells."
+      },
+      {
+        "word": "myopic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Nearsighted; lacking in foresight or keenness of insight."
+      },
+      {
+        "word": "nonage",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "The period of legal minority or youth; immaturity."
+      },
+      {
+        "word": "Nostradamus",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A prophet or seer, named after the 16th-century French astrologer and physician."
+      },
+      {
+        "word": "nubuck",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "Top-grain leather that has been sanded or buffed on the grain side to give a velvety surface."
+      },
+      {
+        "word": "odometer",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An instrument for measuring the distance traveled by a wheeled vehicle."
+      },
+      {
+        "word": "onus",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Used to refer to something that is one's duty or responsibility; a burden."
+      },
+      {
+        "word": "oompah",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "The rhythmic sound of a low-pitched brass instrument such as a tuba in a band."
+      },
+      {
+        "word": "ottoman",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A piece of furniture like a large padded box or footstool without a back or arms."
+      },
+      {
+        "word": "oxalis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A wood sorrel plant with cloverlike leaves and acidic sap."
+      },
+      {
+        "word": "panary",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of or relating to bread or breadmaking."
+      },
+      {
+        "word": "pariah",
+        "partOfSpeech": "noun",
+        "origin": "Tamil",
+        "definition": "An outcast; a person who is despised or rejected by society."
+      },
+      {
+        "word": "pathos",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A quality that evokes pity or sadness."
+      },
+      {
+        "word": "paucity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The presence of something only in small or insufficient quantities; smallness of number."
+      },
+      {
+        "word": "phenotype",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "The set of observable characteristics of an individual resulting from the interaction of its genotype with the environment."
+      },
+      {
+        "word": "philosophize",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "To speculate or theorize about fundamental or serious issues, especially in a tedious or pompous way."
+      },
+      {
+        "word": "phoenix",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A unique mythical bird that lived for centuries and rose anew from its own ashes."
+      },
+      {
+        "word": "phonetician",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An expert in or student of phonetics."
+      },
+      {
+        "word": "pilaster",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "A rectangular column, especially one projecting from a wall."
+      },
+      {
+        "word": "pilferer",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A thief who steals items of small value."
+      },
+      {
+        "word": "pinnacle",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "The most successful point; the culmination or high pointed piece of rock or architecture."
+      },
+      {
+        "word": "pious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Devoutly religious."
+      },
+      {
+        "word": "pituitary",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to the major endocrine gland at the base of the brain that regulates growth and other glands."
+      },
+      {
+        "word": "plantain",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A starchy bananalike tropical fruit that is typically cooked before eating; also a common weed."
+      },
+      {
+        "word": "plaudits",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "An expression of praise or approval; applause."
+      },
+      {
+        "word": "Podunk",
+        "partOfSpeech": "noun",
+        "origin": "Algonquian",
+        "definition": "A hypothetical small, isolated, and unimportant town."
+      },
+      {
+        "word": "pontiff",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A head religious figure or high priest, especially the Pope."
+      },
+      {
+        "word": "posse",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A body of men summoned by a sheriff to enforce the law; a group of people with a common characteristic."
+      },
+      {
+        "word": "prima donna",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "The chief female singer in an opera; a very temperamental person with an inflated view of their own talent."
+      },
+      {
+        "word": "prolix",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Using or containing too many words; tediously lengthy."
+      },
+      {
+        "word": "proprioceptive",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to stimuli that are produced and perceived within an organism, especially those connected with the position and movement of the body."
+      },
+      {
+        "word": "protectorate",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A state that is controlled and protected by another."
+      },
+      {
+        "word": "provincial",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of or concerning a province; narrow-minded or unsophisticated."
+      },
+      {
+        "word": "proviso",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "A condition attached to an agreement."
+      },
+      {
+        "word": "puchero",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A traditional Spanish or Latin American stew of meat, chickpeas, and vegetables."
+      },
+      {
+        "word": "pugilist",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A boxer, especially a professional one."
+      },
+      {
+        "word": "pyrite",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A shiny yellow mineral consisting of iron disulfide, commonly known as fool's gold."
+      },
+      {
+        "word": "qualms",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "Sudden misgivings, uneasy feelings of doubt, or faintheartedness."
+      },
+      {
+        "word": "quid pro quo",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A favor or advantage granted or expected in return for something."
+      },
+      {
+        "word": "quiddity",
+        "partOfSpeech": "noun",
+        "origin": "Medieval Latin",
+        "definition": "The inherent nature or essence of someone or something."
+      },
+      {
+        "word": "quince",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A hard, acid pear-shaped fruit used in preserves or as flavoring."
+      },
+      {
+        "word": "QWERTY",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Denoting the standard layout on English-language typewriters and keyboards."
+      },
+      {
+        "word": "raucous",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Making or constituting a disturbingly harsh and loud noise; disorderly."
+      },
+      {
+        "word": "realgar",
+        "partOfSpeech": "noun",
+        "origin": "Arabic",
+        "definition": "A bright red mineral consisting of arsenic sulfide, used in pigments and fireworks."
+      },
+      {
+        "word": "realm",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A kingdom, or a field or domain of activity or interest."
+      },
+      {
+        "word": "Realtor",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A real estate agent who is a member of the National Association of Realtors."
+      },
+      {
+        "word": "redolent",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Strongly reminiscent or suggestive of; fragrant or sweet-smelling."
+      },
+      {
+        "word": "regalia",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "The emblems or insignia of royalty; the distinctive clothing worn at formal occasions."
+      },
+      {
+        "word": "reggae",
+        "partOfSpeech": "noun",
+        "origin": "Jamaican English",
+        "definition": "A style of popular music with a strongly accented subsidiary beat, originating in Jamaica."
+      },
+      {
+        "word": "regnal",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of or relating to a reign or a reigning monarch."
+      },
+      {
+        "word": "reprieve",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A cancellation or postponement of a punishment; a temporary relief."
+      },
+      {
+        "word": "reprisal",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "An act of retaliation."
+      },
+      {
+        "word": "résumé",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A brief account of a person's education, qualifications, and previous experience, typically sent with a job application."
+      },
+      {
+        "word": "retinol",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Vitamin A1, an alcohol found in animal tissues and used in skin-care products."
+      },
+      {
+        "word": "revenant",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A person who has returned, especially supposedly from the dead."
+      },
+      {
+        "word": "ricochet",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "Of a bullet or other projectile, to rebound one or more times off a surface."
+      },
+      {
+        "word": "rictus",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A fixed grimace or grin; the gape of a bird's mouth."
+      },
+      {
+        "word": "ritziness",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "The quality of being expensively stylish or luxurious."
+      },
+      {
+        "word": "rollicking",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Exuberantly lively and amusing."
+      },
+      {
+        "word": "rosin",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A solid form of resin obtained from pines, rubbed on violin bows to increase friction."
+      },
+      {
+        "word": "rugose",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Wrinkled or corrugated."
+      },
+      {
+        "word": "schooner",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A sailing ship with two or more masts, typically with the foremast smaller than the mainmast."
+      },
+      {
+        "word": "sclerosis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Abnormal hardening of body tissue."
+      },
+      {
+        "word": "scrivener",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A clerk, scribe, or notary."
+      },
+      {
+        "word": "scumble",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "To modify a painting by applying a very thin coat of opaque paint to give a softer or duller effect."
+      },
+      {
+        "word": "secant",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A straight line that cuts a curve in two or more parts; a trigonometric function."
+      },
+      {
+        "word": "settee",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A long upholstered seat for more than one person, typically with a back and arms."
+      },
+      {
+        "word": "shebang",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A matter, operation, or set of circumstances; the whole affair."
+      },
+      {
+        "word": "sheldrake",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "A large, strikingly patterned duck or merganser."
+      },
+      {
+        "word": "shoji",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A Japanese paper screen used as a room divider or sliding door."
+      },
+      {
+        "word": "sieve",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A utensil consisting of a wire or plastic mesh held in a frame, used for straining solids from liquids."
+      },
+      {
+        "word": "simpatico",
+        "partOfSpeech": "adjective",
+        "origin": "Italian",
+        "definition": "Likeable and easy to get along with; having a shared outlook."
+      },
+      {
+        "word": "soothsayer",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A person supposed to be able to foresee the future."
+      },
+      {
+        "word": "staid",
+        "partOfSpeech": "adjective",
+        "origin": "Middle English",
+        "definition": "Sedate, respectable, and unadventurous."
+      },
+      {
+        "word": "stalwart",
+        "partOfSpeech": "adjective",
+        "origin": "Old English",
+        "definition": "Loyal, reliable, and hardworking; physically strong."
+      },
+      {
+        "word": "stegosaur",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A large plant-eating dinosaur with a double row of bony plates along its back and spikes on its tail."
+      },
+      {
+        "word": "stevia",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "A South American herb whose leaves are used as a natural zero-calorie sweetener."
+      },
+      {
+        "word": "suet",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "The hard white fat on the kidneys and loins of cattle and sheep, used in cooking and bird feed."
+      },
+      {
+        "word": "sylph",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "An imaginary spirit of the air; a slender, graceful woman or girl."
+      },
+      {
+        "word": "tae kwon do",
+        "partOfSpeech": "noun",
+        "origin": "Korean",
+        "definition": "A modern Korean martial art characterized especially by high, fast kicking techniques."
+      },
+      {
+        "word": "tantrum",
+        "partOfSpeech": "noun",
+        "origin": "Unknown",
+        "definition": "An uncontrolled outburst of anger and frustration, typically in a young child."
+      },
+      {
+        "word": "tensile",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to tension; capable of being drawn out or stretched."
+      },
+      {
+        "word": "tepidity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Lukewarmness; lack of enthusiasm."
+      },
+      {
+        "word": "thoroughbred",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A horse of a breed developed in England for racing; an animal of pure breed."
+      },
+      {
+        "word": "thyme",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A low-growing aromatic plant of the mint family used as a culinary herb."
+      },
+      {
+        "word": "tiffin",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-Indian",
+        "definition": "A light meal, especially lunch, in India."
+      },
+      {
+        "word": "Tinseltown",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A nickname for Hollywood and the American film industry."
+      },
+      {
+        "word": "titian",
+        "partOfSpeech": "adjective",
+        "origin": "Italian",
+        "definition": "Of a bright golden-auburn color, named after the Venetian painter Titian."
+      },
+      {
+        "word": "trefoil",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "A small plant with three-lobed leaves such as clover, or an ornamental three-lobed architectural design."
+      },
+      {
+        "word": "trellis",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A framework of light wooden or metal bars chiefly used as a support for climbing plants."
+      },
+      {
+        "word": "tubular",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Long, round, and hollow like a tube."
+      },
+      {
+        "word": "tussock",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A compact tuft especially of grass or sedge."
+      },
+      {
+        "word": "ufology",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "The study of unidentified flying objects (UFOs)."
+      },
+      {
+        "word": "unmoored",
+        "partOfSpeech": "adjective",
+        "origin": "English",
+        "definition": "Released from moorings; insecure, confused, or lacking a sense of grounding."
+      },
+      {
+        "word": "upbraid",
+        "partOfSpeech": "verb",
+        "origin": "Old English",
+        "definition": "To find fault with or reprimand someone severely."
+      },
+      {
+        "word": "ursine",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to or resembling bears."
+      },
+      {
+        "word": "uveal",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to the uvea, the pigmented middle layer of the eye."
+      },
+      {
+        "word": "uvula",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A fleshy extension at the back of the soft palate which hangs above the throat."
+      },
+      {
+        "word": "vague",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of uncertain, indefinite, or unclear character or meaning."
+      },
+      {
+        "word": "vandalize",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "To deliberately destroy or damage public or private property."
+      },
+      {
+        "word": "vanguard",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A group of people leading the way in new developments or ideas; the forefront of a movement or army."
+      },
+      {
+        "word": "vanquish",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "To defeat thoroughly."
+      },
+      {
+        "word": "veganism",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "The practice of eating only food not derived from animals and typically avoiding the use of other animal products."
+      },
+      {
+        "word": "vegetarian",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A person who does not eat meat, and sometimes other animal products."
+      },
+      {
+        "word": "vehicular",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to a vehicle or vehicles."
+      },
+      {
+        "word": "vendage",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A grape harvest or vintage."
+      },
+      {
+        "word": "verbena",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A flowering plant with clusters of bright, often fragrant flowers."
+      },
+      {
+        "word": "vernal",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of, in, or appropriate to spring."
+      },
+      {
+        "word": "vetiver",
+        "partOfSpeech": "noun",
+        "origin": "Tamil",
+        "definition": "A tropical grass whose fragrant roots yield an essential oil used in perfumery."
+      },
+      {
+        "word": "vice versa",
+        "partOfSpeech": "adverb",
+        "origin": "Latin",
+        "definition": "With the main items in the preceding statement the other way around."
+      },
+      {
+        "word": "volary",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A large birdcage or aviary (also spelled volery)."
+      },
+      {
+        "word": "wilco",
+        "partOfSpeech": "interjection",
+        "origin": "English",
+        "definition": "Used in radio communication to indicate that an instruction has been received and will be complied with ('will comply')."
+      },
+      {
+        "word": "wobbulator",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "An electronic signal generator whose output frequency is varied continuously over a range for testing circuits."
+      },
+      {
+        "word": "yardang",
+        "partOfSpeech": "noun",
+        "origin": "Uyghur",
+        "definition": "A sharp irregular ridge of compact sand or rock lying in the direction of the current wind in exposed desert regions."
+      },
+      {
+        "word": "Yorkshire",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A historic county in northern England, or a breed of pig or terrier originating there."
+      }
+    ]
+  },
+  {
+    "level": "3-bee (Removed in 2027)",
+    "words": [
+      {
+        "word": "acacia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A tree or shrub of warm climates that bears spikes or clusters of yellow or white flowers and is typically thorny."
+      },
+      {
+        "word": "acetaminophen",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A widely used nonprescription analgesic and antipyretic drug (also known as paracetamol)."
+      },
+      {
+        "word": "acetone",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "A colorless volatile liquid ketone made by oxidizing isopropanol, used as an organic solvent and nail polish remover."
+      },
+      {
+        "word": "adieu",
+        "partOfSpeech": "interjection",
+        "origin": "French",
+        "definition": "Goodbye; a farewell."
+      },
+      {
+        "word": "agitprop",
+        "partOfSpeech": "noun",
+        "origin": "Russian",
+        "definition": "Political propaganda, especially in art or literature."
+      },
+      {
+        "word": "ahimsa",
+        "partOfSpeech": "noun",
+        "origin": "Sanskrit",
+        "definition": "In Hinduism, Buddhism, and Jainism, the principle of nonviolence toward all living things."
+      },
+      {
+        "word": "ailette",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A small flat metal plate formerly attached to the shoulder of medieval armor for protection or heraldic display."
+      },
+      {
+        "word": "amour propre",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A sense of one's own worth; self-respect or self-esteem."
+      },
+      {
+        "word": "amphistylar",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Having columns along both sides or at both ends of a building."
+      },
+      {
+        "word": "amuse-gueule",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A small savory appetizer or hors d'oeuvre served before a meal."
+      },
+      {
+        "word": "anabathmoi",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Short hymns or antiphons sung in the Eastern Orthodox Church, based on the Psalms of Ascent."
+      },
+      {
+        "word": "anaphylaxis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An acute, potentially life-threatening allergic reaction to an antigen to which the body has become hypersensitive."
+      },
+      {
+        "word": "anathema",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Something or someone that one vehemently dislikes; a formal ecclesiastical curse."
+      },
+      {
+        "word": "ancien régime",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "The political and social system of France before the Revolution of 1789; any former political system."
+      },
+      {
+        "word": "anemone",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A plant of the buttercup family with brightly colored flowers, or a sedentary marine coelenterate with tentacles."
+      },
+      {
+        "word": "aphasia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Loss of ability to understand or express speech, caused by brain damage."
+      },
+      {
+        "word": "Appaloosa",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A horse of an American breed developed by the Nez Perce people, typically having a spotted coat."
+      },
+      {
+        "word": "après",
+        "partOfSpeech": "preposition",
+        "origin": "French",
+        "definition": "After; used in English mainly in phrases denoting social activities following a sport, such as après-ski."
+      },
+      {
+        "word": "baleen",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Whalebone; horny plates hanging from the upper jaw of certain whales used to filter plankton from seawater."
+      },
+      {
+        "word": "bas-relief",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A sculptural technique in which the image projects slightly from the background plane."
+      },
+      {
+        "word": "bauxite",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "An amorphous clayey rock that is the chief commercial ore of aluminum."
+      },
+      {
+        "word": "bavardage",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Idle chatter or gossip."
+      },
+      {
+        "word": "bergère",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "An upholstered armchair with closed sides and a loose seat cushion, originating in 18th-century France."
+      },
+      {
+        "word": "bêtise",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A foolish or stupid remark or action."
+      },
+      {
+        "word": "betony",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A European plant of the mint family with spikes of reddish-purple flowers, formerly used medicinally."
+      },
+      {
+        "word": "bibelot",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A small decorative object, curio, or trinket."
+      },
+      {
+        "word": "blatherskite",
+        "partOfSpeech": "noun",
+        "origin": "Scottish",
+        "definition": "A person who talks at great length without making much sense; foolish talk."
+      },
+      {
+        "word": "bobolink",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A North American songbird of the New World blackbird family that breeds in grasslands and migrates to South America."
+      },
+      {
+        "word": "bouclé",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Yarn with a looped or curled ply, or fabric woven from it."
+      },
+      {
+        "word": "bouillon",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A clear, thin broth made by stewing meat, fish, or vegetables in water."
+      },
+      {
+        "word": "brume",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Mist or fog."
+      },
+      {
+        "word": "Bunyanesque",
+        "partOfSpeech": "adjective",
+        "origin": "American English",
+        "definition": "Of gigantic size or strength, reminiscent of the folk hero Paul Bunyan."
+      },
+      {
+        "word": "corrigenda",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Things to be corrected, especially a list of errors in a printed book."
+      },
+      {
+        "word": "coterie",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A small, tight-knit group of people with shared interests or tastes, especially one that is exclusive."
+      },
+      {
+        "word": "coup de grace",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A final blow or shot given to kill a wounded person or animal; an action that settles or puts an end to something."
+      },
+      {
+        "word": "croustade",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A crisp pastry or hollowed-out bread case filled with a savory mixture."
+      },
+      {
+        "word": "de rigueur",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "Required by etiquette, fashion, or custom."
+      },
+      {
+        "word": "degauss",
+        "partOfSpeech": "verb",
+        "origin": "German",
+        "definition": "To remove unwanted magnetism from an object such as a ship's hull or a magnetic storage medium."
+      },
+      {
+        "word": "demitasse",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A small coffee cup, or the strong black coffee served in it."
+      },
+      {
+        "word": "dhole",
+        "partOfSpeech": "noun",
+        "origin": "Kannada",
+        "definition": "A wild dog of Asia with a reddish coat that hunts in packs."
+      },
+      {
+        "word": "dragée",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A bite-sized confection with a hard outer shell, such as a sugar-coated almond or tiny silver candy ball."
+      },
+      {
+        "word": "duello",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "The art, practice, or formal code of dueling."
+      },
+      {
+        "word": "effleurage",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A form of massage involving circular stroking movements made with the palm of the hand."
+      },
+      {
+        "word": "élan",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Energy, style, and enthusiasm; spirit and flair."
+      },
+      {
+        "word": "emollient",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Having the quality of softening or soothing the skin; attempting to avoid confrontation."
+      },
+      {
+        "word": "emphysema",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A lung condition in which the air sacs are damaged and enlarged, causing breathlessness."
+      },
+      {
+        "word": "enoki",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "A small, slender white edible mushroom with a mild flavor, used in East Asian cooking."
+      },
+      {
+        "word": "estovers",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "Necessities or supplies allowed by law, especially wood a tenant is legally permitted to take from a landlord's estate for fuel or repairs."
+      },
+      {
+        "word": "étouffée",
+        "partOfSpeech": "noun",
+        "origin": "Louisiana French",
+        "definition": "A Cajun and Creole shellfish stew, typically made with crawfish or shrimp, served over rice."
+      },
+      {
+        "word": "fibromyalgia",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A chronic disorder characterized by widespread musculoskeletal pain, fatigue, and tenderness in localized areas."
+      },
+      {
+        "word": "Formica",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A hard, durable plastic laminate used for countertops and table surfaces (originally a trademark)."
+      },
+      {
+        "word": "gaffe",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "An unintentional act or remark causing embarrassment to its originator; a social or political blunder (also spelled gaff)."
+      },
+      {
+        "word": "Galahad",
+        "partOfSpeech": "noun",
+        "origin": "Welsh",
+        "definition": "A person of exemplary nobility and purity, named after the Arthurian knight Sir Galahad."
+      },
+      {
+        "word": "gambol",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "To run, jump, or skip around playfully."
+      },
+      {
+        "word": "genet",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A slender, nocturnal catlike African mammal related to the civet, with a spotted coat and long ringed tail."
+      },
+      {
+        "word": "Groenendael",
+        "partOfSpeech": "noun",
+        "origin": "Dutch",
+        "definition": "A long-haired black variety of Belgian shepherd dog."
+      },
+      {
+        "word": "hangul",
+        "partOfSpeech": "noun",
+        "origin": "Korean",
+        "definition": "The phonetic alphabet of Korea (replaced by 'Hankul' in the 2027 list)."
+      },
+      {
+        "word": "hoi polloi",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The masses; the common people."
+      },
+      {
+        "word": "isagoge",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An introductory treatise or essay, especially in philosophy or theology."
+      },
+      {
+        "word": "jai alai",
+        "partOfSpeech": "noun",
+        "origin": "Basque",
+        "definition": "A fast-paced court game played with a hard ball and curved wicker baskets strapped to the players' wrists."
+      },
+      {
+        "word": "Jungian",
+        "partOfSpeech": "adjective",
+        "origin": "German",
+        "definition": "Relating to or characteristic of the Swiss psychiatrist Carl Jung or his psychological theories."
+      },
+      {
+        "word": "Keplerian",
+        "partOfSpeech": "adjective",
+        "origin": "German",
+        "definition": "Relating to the German astronomer Johannes Kepler or his laws of planetary motion."
+      },
+      {
+        "word": "kichel",
+        "partOfSpeech": "noun",
+        "origin": "Yiddish",
+        "definition": "A light, sweet, airy Jewish cookie made with eggs, sugar, and flour."
+      },
+      {
+        "word": "kwashiorkor",
+        "partOfSpeech": "noun",
+        "origin": "Ga",
+        "definition": "A form of severe malnutrition in young children caused by a diet lacking in protein."
+      },
+      {
+        "word": "lecithin",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A group of fatty substances occurring in animal and plant tissues, used as an emulsifier in food."
+      },
+      {
+        "word": "macchiato",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "An espresso coffee drink topped with a small amount of foamed or steamed milk."
+      },
+      {
+        "word": "mademoiselle",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A title or form of address used of or to an unmarried French-speaking woman."
+      },
+      {
+        "word": "malaise",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A general feeling of discomfort, illness, or uneasiness whose exact cause is difficult to identify."
+      },
+      {
+        "word": "megrims",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Low spirits, depression, or whimsical fancies; also a migraine headache."
+      },
+      {
+        "word": "meringue",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A mixture of stiffly beaten egg whites and sugar baked at low temperature, used as a dessert or topping."
+      },
+      {
+        "word": "moiety",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Each of two parts into which a thing is or can be divided; a half."
+      },
+      {
+        "word": "moraine",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A mass of rocks and sediment carried down and deposited by a glacier."
+      },
+      {
+        "word": "mufti",
+        "partOfSpeech": "noun",
+        "origin": "Arabic",
+        "definition": "A Muslim legal expert empowered to give rulings on religious matters; also plain clothes worn by military personnel."
+      },
+      {
+        "word": "Muzak",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "Recorded light background music played in public places such as elevators and stores (originally a trademark)."
+      },
+      {
+        "word": "Naugahyde",
+        "partOfSpeech": "noun",
+        "origin": "American English",
+        "definition": "A brand of artificial leather made of a fabric backing coated with vinyl resin."
+      },
+      {
+        "word": "nival",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Growing in or relating to snow."
+      },
+      {
+        "word": "nyctinasty",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The circadian rhythmic movement of plant parts, such as the closing of flowers or folding of leaves at night."
+      },
+      {
+        "word": "ogival",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "Having the form of a pointed arch or double-curved line."
+      },
+      {
+        "word": "ormolu",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A gold-colored alloy of copper, zinc, and tin used in decorating furniture and making ornaments."
+      },
+      {
+        "word": "orogeny",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The geological process of mountain formation through the folding and faulting of the earth's crust."
+      },
+      {
+        "word": "oryx",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A large antelope living in arid regions of Africa and Arabia, having long straight or slightly curved horns."
+      },
+      {
+        "word": "ostium",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A small opening or orifice in an anatomical structure."
+      },
+      {
+        "word": "Ouagadougou",
+        "partOfSpeech": "noun",
+        "origin": "Mossi",
+        "definition": "The capital and largest city of Burkina Faso."
+      },
+      {
+        "word": "oud",
+        "partOfSpeech": "noun",
+        "origin": "Arabic",
+        "definition": "A pear-shaped stringed musical instrument resembling a lute, widely used in Middle Eastern music."
+      },
+      {
+        "word": "outré",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "Unusual and startling; bizarre or extravagant."
+      },
+      {
+        "word": "palaver",
+        "partOfSpeech": "noun",
+        "origin": "Portuguese",
+        "definition": "Unnecessarily elaborate or trivial talk; idle chatter or a lengthy parley."
+      },
+      {
+        "word": "parallax",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "The apparent displacement or difference in position of an object viewed along two different lines of sight."
+      },
+      {
+        "word": "pekoe",
+        "partOfSpeech": "noun",
+        "origin": "Chinese",
+        "definition": "A high-grade black tea made from young leaves."
+      },
+      {
+        "word": "phlox",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A North American garden plant with clusters of brightly colored, often fragrant flowers."
+      },
+      {
+        "word": "piccata",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "Thin slices of meat, such as veal or chicken, sautéed and served in a sauce of butter, lemon juice, and capers."
+      },
+      {
+        "word": "pinniped",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A carnivorous aquatic mammal of the order comprising seals, sea lions, and walruses."
+      },
+      {
+        "word": "Promethean",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Daringly creative or original, reminiscent of the Greek Titan Prometheus."
+      },
+      {
+        "word": "psoriasis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A chronic skin disease marked by red, itchy, scaly patches."
+      },
+      {
+        "word": "quasar",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A massive and extremely remote celestial object emitting exceptionally large amounts of energy."
+      },
+      {
+        "word": "quokka",
+        "partOfSpeech": "noun",
+        "origin": "Nyungar",
+        "definition": "A small, stocky nocturnal marsupial of the kangaroo family native to southwestern Australia."
+      },
+      {
+        "word": "realpolitik",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "A system of politics or principles based on practical rather than moral or ideological considerations."
+      },
+      {
+        "word": "rembrandt",
+        "partOfSpeech": "noun",
+        "origin": "Dutch",
+        "definition": "A painting by the Dutch master Rembrandt, or a work of art of comparable mastery."
+      },
+      {
+        "word": "rennet",
+        "partOfSpeech": "noun",
+        "origin": "Middle English",
+        "definition": "Curdled milk from the stomach of an unweaned calf, containing the enzyme rennin and used in curdling milk for cheese."
+      },
+      {
+        "word": "rhyton",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An ancient Greek drinking vessel shaped like an animal's head or a horn."
+      },
+      {
+        "word": "rissole",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A compressed mixture of minced meat or fish, coated in breadcrumbs or pastry and fried."
+      },
+      {
+        "word": "roseola",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "A mild viral disease of infants and young children marked by a high fever followed by a rose-colored skin rash."
+      },
+      {
+        "word": "rutabaga",
+        "partOfSpeech": "noun",
+        "origin": "Swedish",
+        "definition": "A large, edible turnip with a yellowish root."
+      },
+      {
+        "word": "Sbrinz",
+        "partOfSpeech": "noun",
+        "origin": "Swiss German",
+        "definition": "A very hard, aged Swiss grating cheese made from cow's milk."
+      },
+      {
+        "word": "sciatica",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Pain affecting the back, hip, and outer side of the leg, caused by compression of a spinal nerve root."
+      },
+      {
+        "word": "seine",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A large fishing net that hangs vertically in the water with floats at the top and weights at the bottom."
+      },
+      {
+        "word": "Sir Roger de Coverley",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A lively traditional English country dance similar to the Virginia reel."
+      },
+      {
+        "word": "sorrel",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "A European herb with tart, arrow-shaped leaves used in cooking; also a light reddish-brown horse."
+      },
+      {
+        "word": "spindle",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "A slender rounded rod with tapered ends used in hand spinning to twist and wind thread from raw fiber."
+      },
+      {
+        "word": "spodumene",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A pyroxene mineral consisting of lithium aluminum silicate, an important ore of lithium."
+      },
+      {
+        "word": "stretto",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "A section of a fugue in which the subject is introduced in close succession or overlapping parts, or a faster tempo near the end of a piece."
+      },
+      {
+        "word": "sturnine",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Relating to or resembling starlings."
+      },
+      {
+        "word": "styptic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "Capable of causing bleeding to stop when applied to a wound; astringent."
+      },
+      {
+        "word": "tanager",
+        "partOfSpeech": "noun",
+        "origin": "Tupi",
+        "definition": "A brightly colored New World songbird."
+      },
+      {
+        "word": "taurine",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "Of, relating to, or resembling a bull; also an amino acid found in animal tissues."
+      },
+      {
+        "word": "telegnosis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Knowledge of distant happenings acquired by purported supernatural or extrasensory means; clairvoyance."
+      },
+      {
+        "word": "theca",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "A protective case, sheath, or capsule in biology or anatomy."
+      },
+      {
+        "word": "tikkun",
+        "partOfSpeech": "noun",
+        "origin": "Hebrew",
+        "definition": "In Judaism, the concept of repairing or healing the world (tikkun olam), or a book used to practice Torah reading."
+      },
+      {
+        "word": "tiramisu",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "An Italian dessert consisting of layers of sponge cake soaked in coffee and liqueur with powdered chocolate and mascarpone cheese."
+      },
+      {
+        "word": "toile",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A sheer linen or cotton fabric, often printed with a repeating scenic pastoral design."
+      },
+      {
+        "word": "tomahawk",
+        "partOfSpeech": "noun",
+        "origin": "Algonquian",
+        "definition": "A light ax used as a tool or weapon by Native North Americans."
+      },
+      {
+        "word": "tomalley",
+        "partOfSpeech": "noun",
+        "origin": "Carib",
+        "definition": "The soft green hepatopancreas of a lobster, considered a culinary delicacy."
+      },
+      {
+        "word": "tonsillitis",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "Inflammation of the tonsils."
+      },
+      {
+        "word": "toque",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A woman's small brimless hat, or a tall pleated white hat worn by a chef."
+      },
+      {
+        "word": "towhee",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A large North American sparrow that scratches in leaf litter for food."
+      },
+      {
+        "word": "trompe l'oeil",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "Visual illusion in art, especially used to trick the eye into perceiving a painted detail as a three-dimensional object."
+      },
+      {
+        "word": "tryptophan",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "An essential amino acid found in proteins and needed for the production of serotonin."
+      },
+      {
+        "word": "ullage",
+        "partOfSpeech": "noun",
+        "origin": "Anglo-French",
+        "definition": "The amount by which a container such as a cask or bottle falls short of being full."
+      },
+      {
+        "word": "urushiol",
+        "partOfSpeech": "noun",
+        "origin": "Japanese",
+        "definition": "An oily mixture of organic compounds found in poison ivy, poison oak, and poison sumac that causes an allergic skin rash."
+      },
+      {
+        "word": "Ushuaia",
+        "partOfSpeech": "noun",
+        "origin": "Yaghan",
+        "definition": "A resort town in Tierra del Fuego, Argentina, widely regarded as the southernmost city in the world."
+      },
+      {
+        "word": "velouté",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A savory white sauce made from a roux and a light stock such as veal, chicken, or fish stock."
+      },
+      {
+        "word": "vermeil",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "Gilded silver, bronze, or copper."
+      },
+      {
+        "word": "vignette",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "A brief evocative description, account, or episode; a small illustration or portrait that fades into its background without a definite border."
+      },
+      {
+        "word": "vitiate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "To spoil or impair the quality or efficiency of; to destroy the legal validity of."
+      },
+      {
+        "word": "vizierial",
+        "partOfSpeech": "adjective",
+        "origin": "Arabic",
+        "definition": "Of or relating to a vizier, a high executive officer in certain Muslim countries."
+      },
+      {
+        "word": "Wensleydale",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A crumbly, mild, slightly honeyed white cheese originally made in Wensleydale, North Yorkshire, England."
+      },
+      {
+        "word": "whippoorwill",
+        "partOfSpeech": "noun",
+        "origin": "English",
+        "definition": "A nocturnal North American bird of the nightjar family named after its distinctive repeated call."
+      },
+      {
+        "word": "wushu",
+        "partOfSpeech": "noun",
+        "origin": "Chinese",
+        "definition": "Chinese martial arts, especially as practiced as an exhibition and full-contact sport."
+      },
+      {
+        "word": "xyloglyphy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "Artistic wood carving."
+      }
+    ]
+  }
+]

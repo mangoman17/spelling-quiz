@@ -1,4 +1,4 @@
-const inputFilePath = 'input-word-list/super-bee.json';
+const inputFilePath = 'input-word-list/super-bee-2027.json';
 
 /* Spelling Quiz App - See spelling-quiz.html for UI structure */
 (function(){
