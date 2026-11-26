@@ -1,0 +1,76 @@
+logging:
+  level:
+    root: INFO
+
+app:
+  bee:
+    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-bee
+    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/input-word-list/regional-bee/regional-bee.json
+
+#    parent-directory: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/
+#    output-filename: /Users/m0g00tm/Documents/Tools/spelling-quiz/word-list-generator/src/test/resources/test-input-files/output.json
+
+    allowed-file-extension: .txt
+
+    dictionary-api-enabled: false
+
+#    dictionary-api-url: "https://od-api-sandbox.oxforddictionaries.com/api/v2"
+#    dictionary-api-app-id: f3224629
+#    dictionary-api-app-key: 0eda5e4e115711d9dc81ae799b82dc78
+#    json-path-for-origin: TBD
+#    json-path-for-definition: TBD
+#    json-path-for-part-of-speech: TBD
+
+    # Free dictionary: https://dictionaryapi.dev/
+    dictionary-api-url: https://api.dictionaryapi.dev/api/v2/entries/en/<WORD>
+    dictionary-api-wait-delay-ms: 500
+    dictionary-api-app-id: NA
+    dictionary-api-app-key: NA
+    json-path-for-origin: $[0].origin
+    json-path-for-definition: $[0].meanings[0].definitions[0].definition
+    json-path-for-part-of-speech: $[0].meanings[0].partOfSpeech
+
+    alphabet-groups:
+#      - A,B
+#      - C,D
+#      - E,F,G,H
+#      - I,J,K,L,M
+#      - N,O,P,Q
+#      - R,S
+#      - T,U,V,W,X,Y,Z
+
+      - A,B,C
+      - D,E,F
+      - G,H,I
+      - J,K,L
+      - M,N,O
+      - P,Q,R
+      - S,T,U
+      - V,W,X,Y,Z
+
+#      - A
+#      - B
+#      - C
+#      - D
+#      - E
+#      - F
+#      - G
+#      - H
+#      - I
+#      - J
+#      - K
+#      - L
+#      - M
+#      - N
+#      - O
+#      - P
+#      - Q
+#      - R
+#      - S
+#      - T
+#      - U
+#      - V
+#      - W
+#      - X
+#      - Y
+#      - Z

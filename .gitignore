@@ -1,1 +1,17 @@
 .DS_Store
+.DS_Store/
+.idea/
+.iml
+venv/
+target/
+*.log
+*.tmp
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+coverage/
+output.json
+.vscode/

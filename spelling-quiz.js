@@ -1,11 +1,33 @@
-/* Advanced Spelling Quiz
- * Features: dynamic word loading, shuffle, stats, streak, accuracy, auto-play, adjustable auto-advance, dark mode,
- * export/import progress, keyboard shortcuts, end summary, retry missed.
- */
+const inputFilePath = 'input-word-list/super-bee-2027.json';
+
+/* Spelling Quiz App - See spelling-quiz.html for UI structure */
 (function(){
-  const VERSION = 2;
-  const STORAGE_KEY = 'advSpellingQuizStateV2';
-  const compliments = ["Excellent!","Great job!","Outstanding!","Brilliant!","Impressive!","Bravo!","You're on fire!","Superb!","Fantastic!","Nicely done!","Keep it up!","Well done!","You're amazing!","Marvelous!","Spectacular!,Wonderful","You're a star!","phenominal!","You're crushing it","You're unstoppable!","You're a rockstar!","You're nailing it!"];
+  const VERSION = 1;
+  const STORAGE_KEY = 'spellingQuizStateV1';
+  const compliments = [
+    "Excellent!",
+    "Great job!",
+    "Outstanding!",
+    "Brilliant!",
+    "Impressive!",
+    "Bravo!",
+    "You're on fire!",
+    "Superb!",
+    "Fantastic!",
+    "Nicely done!",
+    "Keep it up!",
+    "Well done!",
+    "You're amazing!",
+    "Marvelous!",
+    "Spectacular!",
+    "Wonderful!",
+    "You're a star!",
+    "Phenomenal!",
+    "You're crushing it!",
+    "You're unstoppable!",
+    "You're a rockstar!",
+    "You're nailing it!"
+  ];
 
   // Elements
   const el = id => document.getElementById(id);
@@ -26,35 +48,35 @@
   const summaryPanel = el('summaryPanel');
   const summaryStats = el('summaryStats');
   const missedList = el('missedList');
-
+  const levelSelect = el('levelSelect');
   // Settings controls
   const shuffleToggle = el('shuffleToggle');
   const autoPlayToggle = el('autoPlayToggle');
   const darkModeToggle = el('darkModeToggle');
   const advanceDelaySelect = el('advanceDelaySelect');
   const importFile = el('importFile');
-
   // Buttons
-  const btn = id => el(id);
-  const submitBtn = btn('submitBtn');
-  const playWordBtn = btn('playWordBtn');
-  const playPOSBtn = btn('playPOSBtn');
-  const playOriginBtn = btn('playOriginBtn');
-  const playDefBtn = btn('playDefBtn');
-  const playAllBtn = btn('playAllBtn');
-  const prevBtn = btn('prevBtn');
-  const nextBtn = btn('nextBtn');
-  const skipBtn = btn('skipBtn');
-  const restartBtn = btn('restartBtn');
-  const exportBtn = btn('exportBtn');
-  const retryMissedBtn = btn('retryMissedBtn');
-  const restartFullBtn = btn('restartFullBtn');
-  const closeSummaryBtn = btn('closeSummaryBtn');
+  const submitBtn = el('submitBtn');
+  const playWordBtn = el('playWordBtn');
+  const playPOSBtn = el('playPOSBtn');
+  const playOriginBtn = el('playOriginBtn');
+  const playDefBtn = el('playDefBtn');
+  const playAllBtn = el('playAllBtn');
+  const prevBtn = el('prevBtn');
+  const nextBtn = el('nextBtn');
+  const skipBtn = el('skipBtn');
+  const restartBtn = el('restartBtn');
+  const exportBtn = el('exportBtn');
+  const retryMissedBtn = el('retryMissedBtn');
+  const restartFullBtn = el('restartFullBtn');
+  const closeSummaryBtn = el('closeSummaryBtn');
 
   // State
-  let words = []; // loaded dynamically
-  let order = []; // index order
-  let dictCache = new Map();
+  let beeWordsData = [];
+  let levelMap = new Map();
+  let currentLevel = null;
+  let words = [];
+  let order = [];
   let advanceTimer = null;
   let state = {
     version: VERSION,
@@ -63,12 +85,12 @@
     incorrect: 0,
     streak: 0,
     maxStreak: 0,
-    results: {}, // word -> {correct:boolean, attempts:number}
+    results: {},
     settings: {
       shuffle: false,
-      autoPlay: false,
-      darkMode: false,
-      advanceDelay: '2000'
+      autoPlay: true,
+      darkMode: true,
+      advanceDelay: '3000'
     },
     order: [],
     completed: false
@@ -95,21 +117,95 @@
 
   function randomShuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]]; } return arr; }
 
-  async function loadWords(){
-    const res = await fetch('input-words-lists/input-words.txt');
-    const text = await res.text();
-    words = text.split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
-    if(!state.order.length || state.order.length !== words.length){
-      order = words.map((_,i)=>i);
-      if(state.settings.shuffle) randomShuffle(order);
-      state.order = order;
-      state.index = 0;
-    } else {
-      order = state.order.slice();
-    }
+  async function loadBeeWordsJson() {
+    const res = await fetch(inputFilePath);
+    beeWordsData = await res.json();
+    levelMap.clear();
+    beeWordsData.forEach(levelObj => {
+      levelMap.set(levelObj.level, levelObj.words);
+    });
+    currentLevel = beeWordsData[0]?.level || null;
+    updateLevelSelector();
+    loadWordsForLevel(currentLevel);
   }
 
-  function currentWord(){ return words[ order[state.index] ]; }
+  function updateLevelSelector() {
+    if (!levelSelect) return;
+    levelSelect.innerHTML = '';
+    beeWordsData.forEach(levelObj => {
+      const opt = document.createElement('option');
+      opt.value = levelObj.level;
+      opt.textContent = levelObj.level;
+      levelSelect.appendChild(opt);
+    });
+    levelSelect.value = currentLevel;
+  }
+
+  function loadWordsForLevel(level) {
+    currentLevel = level;
+    words = (levelMap.get(level) || []).map(w => w.word);
+    order = words.map((_,i)=>i);
+    if(state.settings.shuffle) randomShuffle(order);
+    state.order = order;
+    state.index = 0;
+    saveState();
+    prepareQuestion();
+  }
+
+  function getWordDetails(word) {
+    for (const levelObj of beeWordsData) {
+      const found = levelObj.words.find(w => w.word === word);
+      if (found) return found;
+    }
+    return { word, partOfSpeech: '', origin: '', definition: '' };
+  }
+
+  function clearFeedback(){ feedbackEl.textContent=''; feedbackEl.className='feedback'; }
+
+  function prepareQuestion(){
+    clearFeedback();
+    wordReveal.textContent='(hidden)'; wordReveal.classList.remove('revealed');
+    posText.textContent='-'; originText.textContent='-'; defText.textContent='-';
+    answerInput.value='';
+    focusAnswerInput();
+    updateProgressUI(); updateStatsUI();
+    if(state.settings.autoPlay) speak(currentWord());
+  }
+
+  function focusAnswerInput(select=false){
+    if(!answerInput || state.completed) return;
+    const attempt = () => {
+      answerInput.focus({preventScroll:true});
+      if(select) {
+        try { answerInput.select(); } catch(e){}
+      }
+    };
+    attempt();
+    Promise.resolve().then(()=>{
+      if(document.activeElement !== answerInput) attempt();
+    });
+    setTimeout(()=>{
+      if(document.activeElement !== answerInput && !state.completed) attempt();
+    },0);
+  }
+
+  function speak(text){ if(!('speechSynthesis' in window)||!text) return; const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; window.speechSynthesis.speak(u); }
+  function queueSpeak(lines){ if(!('speechSynthesis' in window)) return; window.speechSynthesis.cancel(); let d=0; lines.forEach(line=>{ if(!line) return; const u=new SpeechSynthesisUtterance(line); u.lang='en-US'; setTimeout(()=>window.speechSynthesis.speak(u), d); d+= Math.max(900, line.split(' ').length*250); }); }
+
+  async function fillInfo(word, revealWord=false){
+    const data = getWordDetails(word);
+
+    posText.textContent = data.partOfSpeech || '-';
+    originText.textContent = data.origin || '-';
+    defText.textContent = data.definition || '(definition unavailable)';
+
+    if(revealWord){
+      wordReveal.textContent = word;
+      wordReveal.classList.add('revealed');
+    }
+    return data;
+  }
+
   function progressPercent(){ return (state.index / Math.max(1, order.length)) *100; }
 
   function updateProgressUI(){
@@ -126,92 +222,6 @@
     statsPanel.accuracy.textContent = `Accuracy: ${acc}%`;
   }
 
-  function inferOriginHeuristic(word){
-    const w = word.toLowerCase();
-    if(/(tion|sion|ique|eau|oir|ette|elle|eaux)$/.test(w) || /[àâêîôûéèëïüçœæ]/.test(w)) return 'French';
-    if(/(sch|kra|berg|stein|reich)$/.test(w)) return 'German';
-    if(/(ski|wicz|icz)$/.test(w)) return 'Polish';
-    if(/(ova|ovae|iev|yev|nik)$/.test(w)) return 'Slavic';
-    if(/(ng|ao|zh|xi)/.test(w)) return 'Chinese (approx.)';
-    if(/(allah|uddin|ullah|qur|sheikh)/.test(w)) return 'Arabic';
-    if(/(kara|giri|bh|pur|ram|esh)$/.test(w)) return 'Indic';
-    return 'Unknown';
-  }
-
-  async function fetchDictionary(word){
-    const key = word.toLowerCase();
-    if(dictCache.has(key)) return dictCache.get(key);
-    try {
-      const r = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
-      if(!r.ok) throw 0;
-      const j = await r.json();
-      const entry = j[0] || {};
-      const meaning = (entry.meanings && entry.meanings[0]) || {};
-      const definition = (meaning.definitions && meaning.definitions[0] && meaning.definitions[0].definition) || '';
-      const pos = meaning.partOfSpeech || '';
-      const origin = entry.origin || inferOriginHeuristic(word);
-      const data = {definition,pos,origin};
-      dictCache.set(key,data); return data;
-    } catch(e){
-      const data = {definition:'',pos:'',origin:inferOriginHeuristic(word)};
-      dictCache.set(key,data); return data;
-    }
-  }
-
-  function clearFeedback(){ feedbackEl.textContent=''; feedbackEl.className='feedback'; }
-
-  function prepareQuestion(){
-    clearFeedback();
-    wordReveal.textContent='(hidden)'; wordReveal.classList.remove('revealed');
-    posText.textContent='-'; originText.textContent='-'; defText.textContent='-';
-    answerInput.value='';
-    focusAnswerInput();
-    updateProgressUI(); updateStatsUI();
-    if(state.settings.autoPlay) speak(currentWord());
-  }
-
-  // Ensure the text input reliably regains focus after navigation & microtasks
-  function focusAnswerInput(select=false){
-    if(!answerInput || state.completed) return;
-    const attempt = () => {
-      answerInput.focus({preventScroll:true});
-      if(select) {
-        try { answerInput.select(); } catch(e){}
-      }
-    };
-    attempt();
-    // Microtask & macrotask retries guard against other handlers stealing focus
-    Promise.resolve().then(()=>{
-      if(document.activeElement !== answerInput) attempt();
-    });
-    setTimeout(()=>{
-      if(document.activeElement !== answerInput && !state.completed) attempt();
-    },0);
-  }
-
-  function speak(text){ if(!('speechSynthesis' in window)||!text) return; const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; window.speechSynthesis.speak(u); }
-  function queueSpeak(lines){ if(!('speechSynthesis' in window)) return; window.speechSynthesis.cancel(); let d=0; lines.forEach(line=>{ if(!line) return; const u=new SpeechSynthesisUtterance(line); u.lang='en-US'; setTimeout(()=>window.speechSynthesis.speak(u), d); d+= Math.max(900, line.split(' ').length*250); }); }
-
-  async function fillInfo(revealWord=false){
-    const w = currentWord();
-    const data = await fetchDictionary(w);
-    if(revealWord){
-      wordReveal.textContent = w; wordReveal.classList.add('revealed');
-      posText.textContent = data.pos || '-';
-      originText.textContent = data.origin || '-';
-      defText.textContent = data.definition || '(definition unavailable)';
-    }
-    return data;
-  }
-
-  function scheduleAdvance(){
-    if(state.settings.advanceDelay === 'manual') return; // user manual
-    if(advanceTimer) clearTimeout(advanceTimer);
-    advanceTimer = setTimeout(()=>{
-      nextQuestion();
-    }, parseInt(state.settings.advanceDelay,10));
-  }
-
   function recordResult(correct){
     const w = currentWord();
     const r = state.results[w] || {correct:null, attempts:0};
@@ -222,11 +232,12 @@
   }
 
   async function submitAnswer(){
-    if(state.completed) return; // ignore if finished
-    const user = answerInput.value.trim();
+    if(state.completed) return;
+    const user = answerInput.value.trim().replace(/\s/g, '');
     const w = currentWord();
-    const data = await fillInfo(true);
-    const correct = user.toLowerCase() === w.toLowerCase();
+    const wordForComparison = currentWord().replace(/\s/g, '');
+    const data = await fillInfo(w, true);
+    const correct = user.toLowerCase() === wordForComparison.toLowerCase();
     recordResult(correct);
     if(correct){
       const compliment = compliments[Math.floor(Math.random()*compliments.length)];
@@ -239,6 +250,20 @@
     }
     saveState(); updateStatsUI();
     scheduleAdvance();
+  }
+
+  function scheduleAdvance(){
+    if(state.settings.advanceDelay === 'manual') return;
+    if(advanceTimer) clearTimeout(advanceTimer);
+    advanceTimer = setTimeout(()=>{
+      nextQuestion();
+    }, parseInt(state.settings.advanceDelay,10));
+  }
+
+  function currentWord() {
+    const word = words[ order[state.index] ];
+    fillInfo(word, false);
+    return word;
   }
 
   function nextQuestion(){
@@ -325,20 +350,14 @@
   }
 
   function handleShortcut(e){
-    if(e.target.tagName === 'INPUT') return; // do not intercept typing
+    if(e.target.tagName === 'INPUT') return;
     switch(e.key.toLowerCase()){
       case 'enter': submitAnswer(); break;
-      case 'o': playOrigin(); break;
-      case 'd': playDefinition(); break;
+      case 'o': { const d=getWordDetails(currentWord()); speak(`Origin: ${d.origin||'unknown'}`); break; }
+      case 'd': { const d=getWordDetails(currentWord()); speak(`Definition: ${d.definition||'not available'}`); break; }
       case 'l': state.settings.autoPlay = !state.settings.autoPlay; autoPlayToggle.checked = state.settings.autoPlay; saveState(); break;
     }
   }
-
-  function playWord(){ speak(currentWord()); }
-  function playPOS(){ fetchDictionary(currentWord()).then(d=> speak(`Part of speech: ${d.pos||'unknown'}`)); }
-  function playOrigin(){ fetchDictionary(currentWord()).then(d=> speak(`Origin: ${d.origin||'unknown'}`)); }
-  function playDefinition(){ fetchDictionary(currentWord()).then(d=> speak(`Definition: ${d.definition||'not available'}`)); }
-  function playAll(){ fetchDictionary(currentWord()).then(d=> queueSpeak([currentWord(), d.pos?`Part of speech: ${d.pos}`:'', d.origin?`Origin: ${d.origin}`:'', d.definition?`Definition: ${d.definition}`:''])); }
 
   // Event bindings
   submitBtn.addEventListener('click', submitAnswer);
@@ -346,11 +365,11 @@
   nextBtn.addEventListener('click', nextQuestion);
   prevBtn.addEventListener('click', prevQuestion);
   skipBtn.addEventListener('click', skipQuestion);
-  playWordBtn.addEventListener('click', playWord);
-  playPOSBtn.addEventListener('click', playPOS);
-  playOriginBtn.addEventListener('click', playOrigin);
-  playDefBtn.addEventListener('click', playDefinition);
-  playAllBtn.addEventListener('click', playAll);
+  playWordBtn.addEventListener('click', ()=>speak(currentWord()));
+  playPOSBtn.addEventListener('click', ()=>{ const d=getWordDetails(currentWord()); speak(`Part of speech: ${d.partOfSpeech||'unknown'}`); });
+  playOriginBtn.addEventListener('click', ()=>{ const d=getWordDetails(currentWord()); speak(`Origin: ${d.origin||'unknown'}`); });
+  playDefBtn.addEventListener('click', ()=>{ const d=getWordDetails(currentWord()); speak(`Definition: ${d.definition||'not available'}`); });
+  playAllBtn.addEventListener('click', ()=>{ const d=getWordDetails(currentWord()); queueSpeak([currentWord(), d.partOfSpeech?`Part of speech: ${d.partOfSpeech}`:'', d.origin?`Origin: ${d.origin}`:'', d.definition?`Definition: ${d.definition}`:'']); });
   restartBtn.addEventListener('click', ()=> restart());
   retryMissedBtn.addEventListener('click', retryMissed);
   restartFullBtn.addEventListener('click', ()=> restart(true));
@@ -361,11 +380,14 @@
   autoPlayToggle.addEventListener('change', ()=> { state.settings.autoPlay = autoPlayToggle.checked; saveState(); });
   darkModeToggle.addEventListener('change', ()=> { state.settings.darkMode = darkModeToggle.checked; document.body.classList.toggle('dark', state.settings.darkMode); saveState(); });
   advanceDelaySelect.addEventListener('change', ()=> { state.settings.advanceDelay = advanceDelaySelect.value; saveState(); });
+  levelSelect.addEventListener('change', ()=> {
+    loadWordsForLevel(levelSelect.value);
+  });
   document.addEventListener('keydown', handleShortcut);
 
   async function init(){
     loadState();
-    await loadWords();
+    await loadBeeWordsJson();
     order = state.order.slice();
     applySettingsToUI();
     updateProgressUI(); updateStatsUI();
@@ -374,3 +396,4 @@
 
   init();
 })();
+
