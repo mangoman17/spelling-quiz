@@ -3151,5 +3151,920 @@
         "definition": "Artistic wood carving."
       }
     ]
+  },
+    {
+    "level": "Tiebreaker Tier-1",
+    "words": [
+      {
+        "word": "abeyance",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "temporary inactivity, cessation, or suspension"
+      },
+      {
+        "word": "acclimate",
+        "partOfSpeech": "verb",
+        "origin": "French",
+        "definition": "to adapt to a new temperature, altitude, or environment"
+      },
+      {
+        "word": "acquiescence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "passive acceptance or submission without protest"
+      },
+      {
+        "word": "ameliorate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to make better or more tolerable"
+      },
+      {
+        "word": "anachronistic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "belonging to a period other than that being portrayed"
+      },
+      {
+        "word": "apocrypha",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "writings or statements of dubious authenticity"
+      },
+      {
+        "word": "archipelago",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "an expanse of water with many scattered islands"
+      },
+      {
+        "word": "asphyxiate",
+        "partOfSpeech": "verb",
+        "origin": "Greek",
+        "definition": "to suffocate or deprive of oxygen"
+      },
+      {
+        "word": "assiduousness",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "constant or close attention to what one is doing"
+      },
+      {
+        "word": "avaricious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "having or showing an extreme greed for wealth"
+      },
+      {
+        "word": "baccalaureate",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "a college bachelor's degree or farewell sermon"
+      },
+      {
+        "word": "bellicose",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "demonstrating aggression and willingness to fight"
+      },
+      {
+        "word": "beneficence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the quality or state of doing or producing good"
+      },
+      {
+        "word": "bureaucracy",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a system of government in which most decisions are made by state officials"
+      },
+      {
+        "word": "cajolery",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "persuasion by flattery or promises"
+      },
+      {
+        "word": "calligraphy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "decorative handwriting or handwritten lettering"
+      },
+      {
+        "word": "camaraderie",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "mutual trust and friendship among people who spend time together"
+      },
+      {
+        "word": "capriciousness",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "a tendency to change mood or behavior suddenly"
+      },
+      {
+        "word": "cauterization",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the burning of part of a body to remove or close off a part of it"
+      },
+      {
+        "word": "chicanery",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "the use of trickery to achieve a political, financial, or legal purpose"
+      },
+      {
+        "word": "circumlocution",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the use of many words where fewer would do"
+      },
+      {
+        "word": "clairvoyant",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "having or exhibiting an ability to perceive events beyond normal sensory contact"
+      },
+      {
+        "word": "commensurate",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "corresponding in size or degree; in proportion"
+      },
+      {
+        "word": "connoisseurship",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "expert knowledge or training, especially in the fine arts"
+      },
+      {
+        "word": "conscientious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "wishing to do what is right, especially to do one's work well"
+      },
+      {
+        "word": "corporeal",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "relating to a person's body, especially as opposed to their spirit"
+      },
+      {
+        "word": "crescendoing",
+        "partOfSpeech": "verb",
+        "origin": "Italian",
+        "definition": "gradually increasing in loudness or intensity"
+      },
+      {
+        "word": "deleteriously",
+        "partOfSpeech": "adverb",
+        "origin": "Greek",
+        "definition": "in a way that causes harm or damage"
+      },
+      {
+        "word": "demagogue",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a political leader who seeks support by appealing to popular desires and prejudices"
+      },
+      {
+        "word": "diaphanousness",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the quality of being light, delicate, and translucent"
+      },
+      {
+        "word": "dilettante",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "a person who cultivates an area of interest without real commitment or knowledge"
+      },
+      {
+        "word": "ebullient",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "cheerful and full of energy"
+      },
+      {
+        "word": "effervescence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "bubbles in a liquid; vivacity and enthusiasm"
+      },
+      {
+        "word": "egregious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "outstandingly bad; shocking"
+      },
+      {
+        "word": "equanimity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "mental calmness, composure, and evenness of temper"
+      },
+      {
+        "word": "esoteric",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "intended for or likely to be understood by only a small number of people"
+      },
+      {
+        "word": "euphemism",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a mild or indirect word substituted for one considered too harsh"
+      },
+      {
+        "word": "exacerbate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to make a problem, bad situation, or negative feeling worse"
+      },
+      {
+        "word": "fastidious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "very attentive to and concerned about accuracy and detail"
+      },
+      {
+        "word": "garrulous",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "excessively talkative, especially on trivial matters"
+      },
+      {
+        "word": "grandiloquence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "pompous or extravagant language, style, or manner"
+      },
+      {
+        "word": "gregarious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "fond of company; sociable"
+      },
+      {
+        "word": "harbingered",
+        "partOfSpeech": "verb",
+        "origin": "Old French",
+        "definition": "signaled the approach of something"
+      },
+      {
+        "word": "idiosyncrasy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a mode of behavior or way of thought peculiar to an individual"
+      },
+      {
+        "word": "ignominious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "deserving or causing public disgrace or shame"
+      },
+      {
+        "word": "imperturbable",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "unable to be upset or excited; calm"
+      },
+      {
+        "word": "incandescent",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "emitting light as a result of being heated"
+      },
+      {
+        "word": "indefatigable",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "persisting tirelessly"
+      },
+      {
+        "word": "insouciant",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "showing a casual lack of concern; indifferent"
+      },
+      {
+        "word": "irascible",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "having or showing a tendency to be easily angered"
+      }
+    ]
+  },
+  {
+    "level": "Tiebreaker Tier-2",
+    "words": [
+      {
+        "word": "abscission",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the natural detachment of parts of a plant, such as dead leaves"
+      },
+      {
+        "word": "accoutrement",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "an additional item of dress or equipment"
+      },
+      {
+        "word": "anesthetize",
+        "partOfSpeech": "verb",
+        "origin": "Greek",
+        "definition": "to administer a substance that induces insensitivity to pain"
+      },
+      {
+        "word": "antithetical",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "directly opposed or contrasted; mutually incompatible"
+      },
+      {
+        "word": "apothegm",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a concise, pithy, instructive saying or aphorism"
+      },
+      {
+        "word": "arrhythmia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a condition in which the heart beats with an irregular or abnormal rhythm"
+      },
+      {
+        "word": "asymptote",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a line that continually approaches a given curve but does not meet it"
+      },
+      {
+        "word": "autocephalous",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "(of an Eastern Christian church) appointing its own head; independent"
+      },
+      {
+        "word": "balustrade",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a railing supported by balusters, especially one forming an ornamental parapet"
+      },
+      {
+        "word": "bdellium",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a fragrant gum resin obtained from trees, similar to myrrh"
+      },
+      {
+        "word": "bludgeoned",
+        "partOfSpeech": "verb",
+        "origin": "English",
+        "definition": "beat repeatedly with a heavy object"
+      },
+      {
+        "word": "bourgeoisie",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "the middle class, typically with reference to its perceived materialistic values"
+      },
+      {
+        "word": "braggadocio",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "boastful or arrogant behavior"
+      },
+      {
+        "word": "cacophony",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a harsh, discordant mixture of sounds"
+      },
+      {
+        "word": "catafalque",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "a decorated wooden framework supporting the coffin of a distinguished person"
+      },
+      {
+        "word": "cesura / caesura",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "a pause near the middle of a line of verse"
+      },
+      {
+        "word": "chrysanthemum",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a popular autumn-blooming garden plant of the daisy family"
+      },
+      {
+        "word": "cloisonné",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "decorative work in which enamel, glass, or gemstones are separated by strips of flattened wire"
+      },
+      {
+        "word": "coelacanth",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a large, bony marine fish once thought to have become extinct with the dinosaurs"
+      },
+      {
+        "word": "concupiscence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "strong desire; lust"
+      },
+      {
+        "word": "contumacy",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "stubborn refusal to obey or comply with authority"
+      },
+      {
+        "word": "coruscate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to flash or sparkle"
+      },
+      {
+        "word": "crepuscule",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "twilight"
+      },
+      {
+        "word": "cyanide",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a salt or ester of hydrocyanic acid, containing the anion CN−"
+      },
+      {
+        "word": "dactylography",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the scientific study of fingerprints as a method of identification"
+      },
+      {
+        "word": "debonair",
+        "partOfSpeech": "adjective",
+        "origin": "Old French",
+        "definition": "confident, stylish, and charming"
+      },
+      {
+        "word": "deliquescent",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "becoming liquid, or having a tendency to become liquid"
+      },
+      {
+        "word": "desiccation",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the removal of moisture from something"
+      },
+      {
+        "word": "diathermic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "permeable to radiant heat"
+      },
+      {
+        "word": "dithyramb",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a wild choral hymn of ancient Greece, especially one dedicated to Dionysus"
+      },
+      {
+        "word": "dysentery",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "infection of the intestines resulting in severe diarrhea"
+      },
+      {
+        "word": "ecclesiastical",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "relating to the Christian Church or its clergy"
+      },
+      {
+        "word": "efflorescence",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the formation of a powdery deposit on the surface of masonry or rock"
+      },
+      {
+        "word": "eleemosynary",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "relating to or dependent on charity; charitable"
+      },
+      {
+        "word": "encomiastic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "praising or eulogizing highly"
+      },
+      {
+        "word": "ephemeral",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "lasting for a very short time"
+      },
+      {
+        "word": "erysipelas",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "an acute, sometimes recurrent disease caused by a bacterial infection of the skin"
+      },
+      {
+        "word": "eviscerate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to disembowel; to deprive of essential content"
+      },
+      {
+        "word": "exophthalmos",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "abnormal protrusion of the eyeball or eyeballs"
+      },
+      {
+        "word": "feuilleton",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a part of a European newspaper or magazine devoted to material designed to entertain"
+      },
+      {
+        "word": "flocculent",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "having or resembling tufts of wool"
+      },
+      {
+        "word": "forfend",
+        "partOfSpeech": "verb",
+        "origin": "Old English",
+        "definition": "to avert, keep away, or prevent (something evil or unpleasant)"
+      },
+      {
+        "word": "fuchsine",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "a synthetic red dye used especially in staining bacteria"
+      },
+      {
+        "word": "gallimaufry",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a confused jumble or medley of things"
+      },
+      {
+        "word": "gastrocnemius",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the chief muscle of the calf of the leg"
+      },
+      {
+        "word": "genuflect",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to lower one's body briefly by bending one knee to the ground in worship or respect"
+      },
+      {
+        "word": "glockenspiel",
+        "partOfSpeech": "noun",
+        "origin": "German",
+        "definition": "a musical percussion instrument having a set of tuned metal pieces mounted in a frame"
+      },
+      {
+        "word": "gonfalon",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "a banner or flag with streamers, hung from a crossbar"
+      },
+      {
+        "word": "gossamery",
+        "partOfSpeech": "adjective",
+        "origin": "Middle English",
+        "definition": "very light, thin, and insubstantial or delicate"
+      },
+      {
+        "word": "guilloche",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a decorative engraving technique in which a very precise intricate pattern is mechanically engraved"
+      }
+    ]
+  },
+  {
+    "level": "Tiebreaker Tier-3",
+    "words": [
+      {
+        "word": "haemophilia / hemophilia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a medical condition in which the ability of the blood to clot is severely reduced"
+      },
+      {
+        "word": "harpsichord",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "a keyboard instrument with horizontal strings plucked by plectra"
+      },
+      {
+        "word": "hecatomb",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "in ancient Greece or Rome, a great public sacrifice, originally of a hundred oxen"
+      },
+      {
+        "word": "herpetology",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the branch of zoology concerned with reptiles and amphibians"
+      },
+      {
+        "word": "hieroglyphics",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "enigmatic or incomprehensible symbols or writing"
+      },
+      {
+        "word": "homunculus",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "a very small human or humanoid creature"
+      },
+      {
+        "word": "hyacinth",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a bulbous plant of the lily family with straplike leaves and a compact spike of bell-shaped flowers"
+      },
+      {
+        "word": "ichthyosaur",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a fossil marine reptile of the Mesozoic era, resembling a dolphin"
+      },
+      {
+        "word": "ignis fatuus",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "a phosphorescent light seen hovering over swampy ground at night"
+      },
+      {
+        "word": "imbroglio",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "an extremely confused, complicated, or embarrassing situation"
+      },
+      {
+        "word": "incunabulum",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "an early printed book, especially one printed before 1501"
+      },
+      {
+        "word": "internecine",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "destructive to both sides in a conflict"
+      },
+      {
+        "word": "isthmus",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a narrow strip of land with sea on either side, forming a link between two larger areas"
+      },
+      {
+        "word": "jacaranda",
+        "partOfSpeech": "noun",
+        "origin": "Tupi",
+        "definition": "a tropical American tree with fernlike leaves and pale purple flowers"
+      },
+      {
+        "word": "jardiniere",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "an ornamental pot or stand for displaying plants or flowers"
+      },
+      {
+        "word": "juggernaut",
+        "partOfSpeech": "noun",
+        "origin": "Sanskrit",
+        "definition": "a huge, powerful, and overwhelming force or institution"
+      },
+      {
+        "word": "kaleidoscopic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "having complex patterns of colors; continually changing"
+      },
+      {
+        "word": "knavery",
+        "partOfSpeech": "noun",
+        "origin": "Old English",
+        "definition": "dishonest or unscrupulous behavior"
+      },
+      {
+        "word": "labyrinthine",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "irregular and twisting; intricate and confusing"
+      },
+      {
+        "word": "lachrymose",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "tearful or given to weeping"
+      },
+      {
+        "word": "lampoonery",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "public criticism using ridicule, irony, or sarcasm"
+      },
+      {
+        "word": "lepidopterist",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a person who studies or collects butterflies and moths"
+      },
+      {
+        "word": "licentious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "promiscuous and unprincipled in sexual matters; disregarding accepted rules"
+      },
+      {
+        "word": "loquacious",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "tending to talk a great deal; talkative"
+      },
+      {
+        "word": "macabre",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "disturbing and horrifying because of involvement with or depiction of death"
+      },
+      {
+        "word": "maestro",
+        "partOfSpeech": "noun",
+        "origin": "Italian",
+        "definition": "a distinguished musician, especially a conductor of classical music"
+      },
+      {
+        "word": "magnanimous",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "generous or forgiving, especially toward a rival or less powerful person"
+      },
+      {
+        "word": "malfeasance",
+        "partOfSpeech": "noun",
+        "origin": "Old French",
+        "definition": "wrongdoing, especially by a public official"
+      },
+      {
+        "word": "mannequin",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a dummy used to display clothes in a store window"
+      },
+      {
+        "word": "marionette",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "a puppet worked from above by strings attached to its limbs"
+      },
+      {
+        "word": "mausoleum",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a building, especially a large and stately one, housing a tomb or tombs"
+      },
+      {
+        "word": "mellifluous",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "(of a voice or words) sweet or musical; pleasant to hear"
+      },
+      {
+        "word": "metamorphosis",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a change of the form or nature of a thing or person into a completely different one"
+      },
+      {
+        "word": "mnemonics",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "the study and development of systems for improving and assisting the memory"
+      },
+      {
+        "word": "myrrh",
+        "partOfSpeech": "noun",
+        "origin": "Semitic",
+        "definition": "a fragrant gum resin obtained from certain trees and used in perfumery, medicines, and incense"
+      },
+      {
+        "word": "narcissism",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "excessive interest in or admiration of oneself and one's physical appearance"
+      },
+      {
+        "word": "nonpareil",
+        "partOfSpeech": "adjective",
+        "origin": "French",
+        "definition": "having no match or equal; unrivaled"
+      },
+      {
+        "word": "obfuscate",
+        "partOfSpeech": "verb",
+        "origin": "Latin",
+        "definition": "to render obscure, unclear, or unintelligible"
+      },
+      {
+        "word": "ochlocracy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "government by the populace; mob rule"
+      },
+      {
+        "word": "onomatopoeic",
+        "partOfSpeech": "adjective",
+        "origin": "Greek",
+        "definition": "relating to or characterized by the formation of a word from a sound associated with what is named"
+      },
+      {
+        "word": "opprobrium",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "harsh criticism or censure"
+      },
+      {
+        "word": "paraphernalia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "miscellaneous articles, especially the equipment needed for a particular activity"
+      },
+      {
+        "word": "perspicacity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the quality of having a ready insight into and understanding of things"
+      },
+      {
+        "word": "pharaoh",
+        "partOfSpeech": "noun",
+        "origin": "Egyptian",
+        "definition": "a ruler in ancient Egypt"
+      },
+      {
+        "word": "pneumonia",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "lung inflammation caused by bacterial or viral infection"
+      },
+      {
+        "word": "propinquity",
+        "partOfSpeech": "noun",
+        "origin": "Latin",
+        "definition": "the state of being close to someone or something; proximity"
+      },
+      {
+        "word": "pusillanimous",
+        "partOfSpeech": "adjective",
+        "origin": "Latin",
+        "definition": "showing a lack of courage or determination; timid"
+      },
+      {
+        "word": "quixotism",
+        "partOfSpeech": "noun",
+        "origin": "Spanish",
+        "definition": "extravagance of enthusiasm or devotion to a visionary ideal"
+      },
+      {
+        "word": "reconnaissance",
+        "partOfSpeech": "noun",
+        "origin": "French",
+        "definition": "military observation of a region to locate an enemy or ascertain strategic features"
+      },
+      {
+        "word": "syzygy",
+        "partOfSpeech": "noun",
+        "origin": "Greek",
+        "definition": "a conjunction or opposition, especially of the moon with the sun"
+      }
+    ]
   }
 ]
